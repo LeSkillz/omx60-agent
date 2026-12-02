@@ -1,15 +1,15 @@
 {
   "_comment": "Agentens larbara parametrar. run_evening.py justerar 'weights' sma steg baserat pa uppmatt information coefficient (IC) per delkomponent. Andra garna 'risk' manuellt - den delen justeras aldrig automatiskt.",
   "version": 2,
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "weights": {
-    "momentum": 0.2628,
-    "trend": 0.5221,
-    "reversal": 0.0348,
-    "volume": 0.0348,
-    "fundamental": 0.0348,
-    "sentiment": 0.0446,
-    "macro": 0.0661
+    "momentum": 0.2827,
+    "trend": 0.5239,
+    "reversal": 0.0349,
+    "volume": 0.0349,
+    "fundamental": 0.0349,
+    "sentiment": 0.0349,
+    "macro": 0.0537
   },
   "weight_bounds": {
     "min": 0.03,

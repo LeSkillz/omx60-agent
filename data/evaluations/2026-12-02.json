@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-02",
+  "n_positions": 8,
+  "hit_rate": 0.375,
+  "avg_signed_return_pct": 0.424,
+  "benchmark_return_pct": 0.755,
+  "equity": 1000959.82,
+  "filled": [
+    "BILL.ST @ 89.25 (1680 st, gap -2.6%)",
+    "TELIA.ST @ 50.88 (2947 st, gap +0.2%)",
+    "SWED-A.ST @ 411.70 (364 st, gap -0.0%)",
+    "ELUX-B.ST @ 29.26 (2723 st, gap -1.0%)"
+  ],
+  "rejected": [
+    "VOLCAR-B.ST (redan exponering mot bolaget)",
+    "SKA-B.ST (bruttoexponeringstak)",
+    "HOLM-B.ST (bruttoexponeringstak)",
+    "BEIJ-B.ST (bruttoexponeringstak)",
+    "EVO.ST (bruttoexponeringstak)",
+    "NIBE-B.ST (maxantal positioner)",
+    "TREL-B.ST (maxantal positioner)",
+    "CAST.ST (maxantal positioner)"
+  ],
+  "closed_trades": [
+    {
+      "signal_date": "2026-11-17",
+      "opened": "2026-11-17",
+      "ticker": "VOLCAR-B.ST",
+      "name": "Volvo Car B",
+      "direction": "short",
+      "horizon": "week",
+      "shares": 5943,
+      "entry": 10.85,
+      "score": -0.384,
+      "confidence": 0.471,
+      "components": {
+        "momentum": -1.0,
+        "trend": -1.0,
+        "reversal": 0.956,
+        "volume": -0.089,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "closed": "2026-12-02",
+      "exit": 10.07,
+      "reason": "tid",
+      "pnl_sek": 4481.47,
+      "pnl_pct": 7.143,
+      "held_days": 12
+    },
+    {
+      "signal_date": "2026-11-19",
+      "opened": "2026-11-19",
+      "ticker": "AAK.ST",
+      "name": "AAK",
+      "direction": "short",
+      "horizon": "week",
+      "shares": 864,
+      "entry": 174.0,
+      "score": -0.366,
+      "confidence": 0.471,
+      "components": {
+        "momentum": -0.526,
+        "trend": -0.859,
+        "reversal": 0.386,
+        "volume": -0.002,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "closed": "2026-12-02",
+      "exit": 173.3,
+      "reason": "tid",
+      "pnl_sek": 304.73,
+      "pnl_pct": 0.402,
+      "held_days": 10
+    },
+    {
+      "signal_date": "2026-11-20",
+      "opened": "2026-11-20",
+      "ticker": "MTRS.ST",
+      "name": "Munters",
+      "direction": "short",
+      "horizon": "week",
+      "shares": 510,
+      "entry": 134.0,
+      "score": -0.401,
+      "confidence": 0.471,
+      "components": {
+        "momentum": -0.594,
+        "trend": -0.865,
+        "reversal": -0.025,
+        "volume": 0.369,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "closed": "2026-12-02",
+      "exit": 136.9,
+      "reason": "tid",
+      "pnl_sek": -1617.16,
+      "pnl_pct": -2.164,
+      "held_days": 9
+    },
+    {
+      "signal_date": "2026-12-02",
+      "opened": "2026-12-02",
+      "ticker": "BILL.ST",
+      "name": "Billerud",
+      "direction": "long",
+      "horizon": "day",
+      "shares": 1680,
+      "entry": 89.25,
+      "score": 0.422,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.066,
+        "trend": 0.727,
+        "reversal": -0.41,
+        "volume": 1.0,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "closed": "2026-12-02",
+      "exit": 88.7,
+      "reason": "tid",
+      "pnl_sek": -1222.96,
+      "pnl_pct": -0.616,
+      "held_days": 1
+    }
+  ],
+  "detail": [
+    {
+      "ticker": "VOLCAR-B.ST",
+      "name": "Volvo Car B",
+      "direction": "short",
+      "horizon": "week",
+      "status": "stangd (tid)",
+      "signed_return_pct": 7.143,
+      "hit": true
+    },
+    {
+      "ticker": "AAK.ST",
+      "name": "AAK",
+      "direction": "short",
+      "horizon": "week",
+      "status": "stangd (tid)",
+      "signed_return_pct": 0.402,
+      "hit": true
+    },
+    {
+      "ticker": "MTRS.ST",
+      "name": "Munters",
+      "direction": "short",
+      "horizon": "week",
+      "status": "stangd (tid)",
+      "signed_return_pct": -2.164,
+      "hit": false
+    },
+    {
+      "ticker": "BILL.ST",
+      "name": "Billerud",
+      "direction": "long",
+      "horizon": "day",
+      "status": "stangd (tid)",
+      "signed_return_pct": -0.616,
+      "hit": false
+    },
+    {
+      "ticker": "HUSQ-B.ST",
+      "name": "Husqvarna B",
+      "direction": "short",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -0.0,
+      "hit": false
+    },
+    {
+      "ticker": "TELIA.ST",
+      "name": "Telia",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": 1.14,
+      "hit": true
+    },
+    {
+      "ticker": "SWED-A.ST",
+      "name": "Swedbank A",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -0.63,
+      "hit": false
+    },
+    {
+      "ticker": "ELUX-B.ST",
+      "name": "Electrolux B",
+      "direction": "short",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -1.88,
+      "hit": false
+    }
+  ],
+  "ic": {
+    "momentum": -0.16398999722145038,
+    "trend": -0.2470267870881484,
+    "reversal": 0.10719644345651569,
+    "volume": 0.10608649746088336,
+    "fundamental": NaN,
+    "sentiment": NaN,
+    "macro": NaN,
+    "score": -0.21555987774381774
+  }
+}
