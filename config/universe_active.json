@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "members": [
     {
       "ticker": "INVE-B.ST",
@@ -77,14 +77,14 @@
       "sector": "Teknik"
     },
     {
-      "ticker": "NDA-SE.ST",
-      "name": "Nordea",
-      "sector": "Finans"
-    },
-    {
       "ticker": "HM-B.ST",
       "name": "H&M B",
       "sector": "Sallankopsvaror"
+    },
+    {
+      "ticker": "NDA-SE.ST",
+      "name": "Nordea",
+      "sector": "Finans"
     },
     {
       "ticker": "ESSITY-B.ST",
@@ -232,14 +232,14 @@
       "sector": "Fastighet"
     },
     {
-      "ticker": "SINCH.ST",
-      "name": "Sinch",
-      "sector": "Teknik"
-    },
-    {
       "ticker": "LATO-B.ST",
       "name": "Latour B",
       "sector": "Finans"
+    },
+    {
+      "ticker": "SINCH.ST",
+      "name": "Sinch",
+      "sector": "Teknik"
     },
     {
       "ticker": "EPI-B.ST",
