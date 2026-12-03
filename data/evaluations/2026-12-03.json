@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-03",
+  "n_positions": 7,
+  "hit_rate": 0.143,
+  "avg_signed_return_pct": -0.484,
+  "benchmark_return_pct": 0.815,
+  "equity": 997580.26,
+  "filled": [
+    "SAND.ST @ 341.70 (328 st, gap +0.5%)",
+    "AAK.ST @ 173.40 (865 st, gap -0.1%)",
+    "SKA-B.ST @ 317.00 (473 st, gap +0.4%)"
+  ],
+  "rejected": [
+    "TELIA.ST (redan exponering mot bolaget)",
+    "HOLM-B.ST (bruttoexponeringstak)",
+    "ELUX-B.ST (redan exponering mot bolaget)",
+    "BEIJ-B.ST (bruttoexponeringstak)",
+    "EVO.ST (bruttoexponeringstak)",
+    "CAST.ST (bruttoexponeringstak)",
+    "TREL-B.ST (bruttoexponeringstak)",
+    "INDT.ST (bruttoexponeringstak)",
+    "INDU-C.ST (bruttoexponeringstak)"
+  ],
+  "closed_trades": [
+    {
+      "signal_date": "2026-12-03",
+      "opened": "2026-12-03",
+      "ticker": "SAND.ST",
+      "name": "Sandvik",
+      "direction": "short",
+      "horizon": "day",
+      "shares": 328,
+      "entry": 341.7,
+      "score": -0.354,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.025,
+        "trend": -0.656,
+        "reversal": -0.139,
+        "volume": -0.147,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "closed": "2026-12-03",
+      "exit": 345.7,
+      "reason": "tid",
+      "pnl_sek": -1537.47,
+      "pnl_pct": -1.171,
+      "held_days": 1
+    }
+  ],
+  "detail": [
+    {
+      "ticker": "SAND.ST",
+      "name": "Sandvik",
+      "direction": "short",
+      "horizon": "day",
+      "status": "stangd (tid)",
+      "signed_return_pct": -1.171,
+      "hit": false
+    },
+    {
+      "ticker": "HUSQ-B.ST",
+      "name": "Husqvarna B",
+      "direction": "short",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -0.0,
+      "hit": false
+    },
+    {
+      "ticker": "TELIA.ST",
+      "name": "Telia",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -0.9,
+      "hit": false
+    },
+    {
+      "ticker": "SWED-A.ST",
+      "name": "Swedbank A",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -0.32,
+      "hit": false
+    },
+    {
+      "ticker": "ELUX-B.ST",
+      "name": "Electrolux B",
+      "direction": "short",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -1.5,
+      "hit": false
+    },
+    {
+      "ticker": "AAK.ST",
+      "name": "AAK",
+      "direction": "short",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -0.29,
+      "hit": false
+    },
+    {
+      "ticker": "SKA-B.ST",
+      "name": "Skanska B",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": 0.79,
+      "hit": true
+    }
+  ],
+  "ic": {
+    "momentum": 0.18233855757845105,
+    "trend": -0.036244372456415604,
+    "reversal": -0.3844059136757531,
+    "volume": 0.02614796806717355,
+    "fundamental": NaN,
+    "sentiment": NaN,
+    "macro": NaN,
+    "score": 0.02984328113978308
+  }
+}
