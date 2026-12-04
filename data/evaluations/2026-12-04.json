@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-04",
+  "n_positions": 6,
+  "hit_rate": 0.0,
+  "avg_signed_return_pct": 0.0,
+  "benchmark_return_pct": null,
+  "equity": 999857.2,
+  "filled": [],
+  "rejected": [
+    "AAK.ST (ingen kurs for dagen)",
+    "TELIA.ST (ingen kurs for dagen)",
+    "SKA-B.ST (ingen kurs for dagen)",
+    "HOLM-B.ST (ingen kurs for dagen)",
+    "ELUX-B.ST (ingen kurs for dagen)",
+    "BEIJ-B.ST (ingen kurs for dagen)",
+    "CAST.ST (ingen kurs for dagen)",
+    "TREL-B.ST (ingen kurs for dagen)",
+    "INDU-C.ST (ingen kurs for dagen)",
+    "SAVE.ST (ingen kurs for dagen)",
+    "ESSITY-B.ST (ingen kurs for dagen)"
+  ],
+  "closed_trades": [],
+  "detail": [
+    {
+      "ticker": "HUSQ-B.ST",
+      "name": "Husqvarna B",
+      "direction": "short",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -0.0,
+      "hit": false
+    },
+    {
+      "ticker": "TELIA.ST",
+      "name": "Telia",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": 0.0,
+      "hit": false
+    },
+    {
+      "ticker": "SWED-A.ST",
+      "name": "Swedbank A",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": 0.0,
+      "hit": false
+    },
+    {
+      "ticker": "ELUX-B.ST",
+      "name": "Electrolux B",
+      "direction": "short",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -0.0,
+      "hit": false
+    },
+    {
+      "ticker": "AAK.ST",
+      "name": "AAK",
+      "direction": "short",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -0.0,
+      "hit": false
+    },
+    {
+      "ticker": "SKA-B.ST",
+      "name": "Skanska B",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": 0.0,
+      "hit": false
+    }
+  ],
+  "ic": {}
+}
