@@ -32,7 +32,7 @@
       "rationale": "",
       "entry_cost": 127.2,
       "last_close": 32.04,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "open_pnl": -0.0,
       "open_pnl_pct": -0.0,
       "to_stop_pct": -3.93,
@@ -71,7 +71,7 @@
       "rationale": "",
       "entry_cost": 149.94,
       "last_close": 50.88,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "open_pnl": 0.0,
       "open_pnl_pct": 0.0,
       "to_stop_pct": -2.34,
@@ -110,7 +110,7 @@
       "rationale": "",
       "entry_cost": 149.86,
       "last_close": 411.7,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "open_pnl": 0.0,
       "open_pnl_pct": 0.0,
       "to_stop_pct": -2.62,
@@ -149,7 +149,7 @@
       "rationale": "",
       "entry_cost": 79.67,
       "last_close": 29.26,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "open_pnl": -0.0,
       "open_pnl_pct": -0.0,
       "to_stop_pct": -6.29,
@@ -188,14 +188,14 @@
       "rationale": "",
       "entry_cost": 149.99,
       "last_close": 173.4,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "open_pnl": -0.0,
       "open_pnl_pct": -0.0,
       "to_stop_pct": -2.73,
       "to_target_pct": 4.56,
-      "days_left": 1,
+      "days_left": 0,
       "progress": 0.375,
-      "action": "Behall"
+      "action": "Stangs vid nasta stangning"
     },
     {
       "signal_date": "2026-12-03",
@@ -227,14 +227,14 @@
       "rationale": "",
       "entry_cost": 149.94,
       "last_close": 317.0,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "open_pnl": 0.0,
       "open_pnl_pct": 0.0,
       "to_stop_pct": -2.51,
       "to_target_pct": 4.19,
-      "days_left": 1,
+      "days_left": 0,
       "progress": 0.375,
-      "action": "Behall"
+      "action": "Stangs vid nasta stangning"
     }
   ],
   "closed_trades": [
@@ -1049,6 +1049,12 @@
     },
     {
       "date": "2026-12-08",
+      "equity": 999857.2,
+      "cash": 906978.82,
+      "open_positions": 6
+    },
+    {
+      "date": "2026-12-09",
       "equity": 999857.2,
       "cash": 906978.82,
       "open_positions": 6
