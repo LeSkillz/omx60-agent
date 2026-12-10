@@ -92,6 +92,11 @@
       "sector": "Dagligvaror"
     },
     {
+      "ticker": "EPI-A.ST",
+      "name": "Epiroc A",
+      "sector": "Industri"
+    },
+    {
       "ticker": "NDA-SE.ST",
       "name": "Nordea",
       "sector": "Finans"
@@ -99,11 +104,6 @@
     {
       "ticker": "ATCO-B.ST",
       "name": "Atlas Copco B",
-      "sector": "Industri"
-    },
-    {
-      "ticker": "EPI-A.ST",
-      "name": "Epiroc A",
       "sector": "Industri"
     },
     {
@@ -172,13 +172,13 @@
       "sector": "Industri"
     },
     {
-      "ticker": "MTRS.ST",
-      "name": "Munters",
+      "ticker": "BEIJ-B.ST",
+      "name": "Beijer Ref B",
       "sector": "Industri"
     },
     {
-      "ticker": "BEIJ-B.ST",
-      "name": "Beijer Ref B",
+      "ticker": "MTRS.ST",
+      "name": "Munters",
       "sector": "Industri"
     },
     {
@@ -197,24 +197,19 @@
       "sector": "Fastighet"
     },
     {
-      "ticker": "GETI-B.ST",
-      "name": "Getinge B",
-      "sector": "Halsovard"
-    },
-    {
       "ticker": "AZA.ST",
       "name": "Avanza Bank",
       "sector": "Finans"
     },
     {
+      "ticker": "GETI-B.ST",
+      "name": "Getinge B",
+      "sector": "Halsovard"
+    },
+    {
       "ticker": "SAVE.ST",
       "name": "Nordnet",
       "sector": "Finans"
-    },
-    {
-      "ticker": "INDT.ST",
-      "name": "Indutrade",
-      "sector": "Industri"
     },
     {
       "ticker": "EPI-B.ST",
@@ -225,6 +220,11 @@
       "ticker": "LATO-B.ST",
       "name": "Latour B",
       "sector": "Finans"
+    },
+    {
+      "ticker": "INDT.ST",
+      "name": "Indutrade",
+      "sector": "Industri"
     },
     {
       "ticker": "ELUX-B.ST",
@@ -287,14 +287,14 @@
       "sector": "Teknik"
     },
     {
-      "ticker": "ALLEI.ST",
-      "name": "Alleima",
-      "sector": "Material"
-    },
-    {
       "ticker": "WIHL.ST",
       "name": "Wihlborgs",
       "sector": "Fastighet"
+    },
+    {
+      "ticker": "ALLEI.ST",
+      "name": "Alleima",
+      "sector": "Material"
     },
     {
       "ticker": "FABG.ST",
