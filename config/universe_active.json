@@ -52,11 +52,6 @@
       "sector": "Finans"
     },
     {
-      "ticker": "ERIC-B.ST",
-      "name": "Ericsson B",
-      "sector": "Teknik"
-    },
-    {
       "ticker": "ASSA-B.ST",
       "name": "Assa Abloy B",
       "sector": "Industri"
@@ -65,6 +60,11 @@
       "ticker": "EQT.ST",
       "name": "EQT",
       "sector": "Finans"
+    },
+    {
+      "ticker": "ERIC-B.ST",
+      "name": "Ericsson B",
+      "sector": "Teknik"
     },
     {
       "ticker": "SEB-A.ST",
@@ -92,6 +92,11 @@
       "sector": "Dagligvaror"
     },
     {
+      "ticker": "TELIA.ST",
+      "name": "Telia",
+      "sector": "Telekom"
+    },
+    {
       "ticker": "EPI-A.ST",
       "name": "Epiroc A",
       "sector": "Industri"
@@ -100,11 +105,6 @@
       "ticker": "NDA-SE.ST",
       "name": "Nordea",
       "sector": "Finans"
-    },
-    {
-      "ticker": "TELIA.ST",
-      "name": "Telia",
-      "sector": "Telekom"
     },
     {
       "ticker": "ATCO-B.ST",
@@ -172,13 +172,13 @@
       "sector": "Industri"
     },
     {
-      "ticker": "BEIJ-B.ST",
-      "name": "Beijer Ref B",
+      "ticker": "LIFCO-B.ST",
+      "name": "Lifco B",
       "sector": "Industri"
     },
     {
-      "ticker": "LIFCO-B.ST",
-      "name": "Lifco B",
+      "ticker": "BEIJ-B.ST",
+      "name": "Beijer Ref B",
       "sector": "Industri"
     },
     {
@@ -212,13 +212,13 @@
       "sector": "Industri"
     },
     {
-      "ticker": "LATO-B.ST",
-      "name": "Latour B",
+      "ticker": "AZA.ST",
+      "name": "Avanza Bank",
       "sector": "Finans"
     },
     {
-      "ticker": "AZA.ST",
-      "name": "Avanza Bank",
+      "ticker": "LATO-B.ST",
+      "name": "Latour B",
       "sector": "Finans"
     },
     {
@@ -232,6 +232,11 @@
       "sector": "Sallankopsvaror"
     },
     {
+      "ticker": "VOLCAR-B.ST",
+      "name": "Volvo Car B",
+      "sector": "Sallankopsvaror"
+    },
+    {
       "ticker": "AXFO.ST",
       "name": "Axfood",
       "sector": "Dagligvaror"
@@ -240,11 +245,6 @@
       "ticker": "LUND-B.ST",
       "name": "Lundbergforetagen B",
       "sector": "Finans"
-    },
-    {
-      "ticker": "VOLCAR-B.ST",
-      "name": "Volvo Car B",
-      "sector": "Sallankopsvaror"
     },
     {
       "ticker": "SINCH.ST",
@@ -277,6 +277,11 @@
       "sector": "Material"
     },
     {
+      "ticker": "WIHL.ST",
+      "name": "Wihlborgs",
+      "sector": "Fastighet"
+    },
+    {
       "ticker": "TRUE-B.ST",
       "name": "Truecaller B",
       "sector": "Teknik"
@@ -285,11 +290,6 @@
       "ticker": "SWEC-B.ST",
       "name": "Sweco B",
       "sector": "Industri"
-    },
-    {
-      "ticker": "WIHL.ST",
-      "name": "Wihlborgs",
-      "sector": "Fastighet"
     },
     {
       "ticker": "ALLEI.ST",
