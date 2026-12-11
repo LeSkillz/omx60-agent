@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-11",
+  "n_positions": 6,
+  "hit_rate": 0.167,
+  "avg_signed_return_pct": 0.325,
+  "benchmark_return_pct": -2.172,
+  "equity": 995171.54,
+  "filled": [],
+  "rejected": [],
+  "closed_trades": [
+    {
+      "signal_date": "2026-12-02",
+      "opened": "2026-12-02",
+      "ticker": "TELIA.ST",
+      "name": "Telia",
+      "direction": "long",
+      "horizon": "week",
+      "shares": 2947,
+      "entry": 50.88,
+      "score": 0.532,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.451,
+        "trend": 0.736,
+        "reversal": -0.217,
+        "volume": 0.139,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "closed": "2026-12-11",
+      "exit": 50.5,
+      "reason": "tid",
+      "pnl_sek": -1418.62,
+      "pnl_pct": -0.747,
+      "held_days": 8
+    },
+    {
+      "signal_date": "2026-12-02",
+      "opened": "2026-12-02",
+      "ticker": "SWED-A.ST",
+      "name": "Swedbank A",
+      "direction": "long",
+      "horizon": "week",
+      "shares": 364,
+      "entry": 411.7,
+      "score": 0.519,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.481,
+        "trend": 0.71,
+        "reversal": 0.096,
+        "volume": -0.409,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "closed": "2026-12-11",
+      "exit": 400.92,
+      "reason": "stop",
+      "pnl_sek": -4219.71,
+      "pnl_pct": -2.618,
+      "held_days": 8
+    },
+    {
+      "signal_date": "2026-12-02",
+      "opened": "2026-12-02",
+      "ticker": "ELUX-B.ST",
+      "name": "Electrolux B",
+      "direction": "short",
+      "horizon": "week",
+      "shares": 2723,
+      "entry": 29.26,
+      "score": -0.477,
+      "confidence": 0.471,
+      "components": {
+        "momentum": -0.519,
+        "trend": -0.6,
+        "reversal": 0.761,
+        "volume": -0.295,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "closed": "2026-12-11",
+      "exit": 26.37,
+      "reason": "tid",
+      "pnl_sek": 7717.99,
+      "pnl_pct": 9.877,
+      "held_days": 8
+    },
+    {
+      "signal_date": "2026-12-03",
+      "opened": "2026-12-03",
+      "ticker": "AAK.ST",
+      "name": "AAK",
+      "direction": "short",
+      "horizon": "week",
+      "shares": 865,
+      "entry": 173.4,
+      "score": -0.679,
+      "confidence": 0.471,
+      "components": {
+        "momentum": -0.675,
+        "trend": -0.865,
+        "reversal": 0.295,
+        "volume": -0.057,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "closed": "2026-12-11",
+      "exit": 178.14,
+      "reason": "stop",
+      "pnl_sek": -4404.18,
+      "pnl_pct": -2.734,
+      "held_days": 7
+    },
+    {
+      "signal_date": "2026-12-03",
+      "opened": "2026-12-03",
+      "ticker": "SKA-B.ST",
+      "name": "Skanska B",
+      "direction": "long",
+      "horizon": "week",
+      "shares": 473,
+      "entry": 317.0,
+      "score": 0.511,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.361,
+        "trend": 0.739,
+        "reversal": -0.443,
+        "volume": 0.102,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "closed": "2026-12-11",
+      "exit": 311.2,
+      "reason": "tid",
+      "pnl_sek": -3040.53,
+      "pnl_pct": -1.83,
+      "held_days": 7
+    }
+  ],
+  "detail": [
+    {
+      "ticker": "TELIA.ST",
+      "name": "Telia",
+      "direction": "long",
+      "horizon": "week",
+      "status": "stangd (tid)",
+      "signed_return_pct": -0.747,
+      "hit": false
+    },
+    {
+      "ticker": "SWED-A.ST",
+      "name": "Swedbank A",
+      "direction": "long",
+      "horizon": "week",
+      "status": "stangd (stop)",
+      "signed_return_pct": -2.618,
+      "hit": false
+    },
+    {
+      "ticker": "ELUX-B.ST",
+      "name": "Electrolux B",
+      "direction": "short",
+      "horizon": "week",
+      "status": "stangd (tid)",
+      "signed_return_pct": 9.877,
+      "hit": true
+    },
+    {
+      "ticker": "AAK.ST",
+      "name": "AAK",
+      "direction": "short",
+      "horizon": "week",
+      "status": "stangd (stop)",
+      "signed_return_pct": -2.734,
+      "hit": false
+    },
+    {
+      "ticker": "SKA-B.ST",
+      "name": "Skanska B",
+      "direction": "long",
+      "horizon": "week",
+      "status": "stangd (tid)",
+      "signed_return_pct": -1.83,
+      "hit": false
+    },
+    {
+      "ticker": "HUSQ-B.ST",
+      "name": "Husqvarna B",
+      "direction": "short",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -0.0,
+      "hit": false
+    }
+  ],
+  "ic": {
+    "momentum": -0.06574139680263229,
+    "trend": 0.2543277112451026,
+    "reversal": -0.464968949321745,
+    "volume": -0.010280776338535058,
+    "fundamental": NaN,
+    "sentiment": NaN,
+    "macro": NaN,
+    "score": 0.1891940705110411
+  }
+}

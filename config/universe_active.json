@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "members": [
     {
       "ticker": "INVE-B.ST",
@@ -102,14 +102,14 @@
       "sector": "Finans"
     },
     {
-      "ticker": "ATCO-B.ST",
-      "name": "Atlas Copco B",
-      "sector": "Industri"
-    },
-    {
       "ticker": "TELIA.ST",
       "name": "Telia",
       "sector": "Telekom"
+    },
+    {
+      "ticker": "ATCO-B.ST",
+      "name": "Atlas Copco B",
+      "sector": "Industri"
     },
     {
       "ticker": "SKF-B.ST",
@@ -177,13 +177,13 @@
       "sector": "Industri"
     },
     {
-      "ticker": "MTRS.ST",
-      "name": "Munters",
+      "ticker": "LIFCO-B.ST",
+      "name": "Lifco B",
       "sector": "Industri"
     },
     {
-      "ticker": "LIFCO-B.ST",
-      "name": "Lifco B",
+      "ticker": "MTRS.ST",
+      "name": "Munters",
       "sector": "Industri"
     },
     {
@@ -195,11 +195,6 @@
       "ticker": "BALD-B.ST",
       "name": "Balder B",
       "sector": "Fastighet"
-    },
-    {
-      "ticker": "AZA.ST",
-      "name": "Avanza Bank",
-      "sector": "Finans"
     },
     {
       "ticker": "GETI-B.ST",
@@ -219,6 +214,11 @@
     {
       "ticker": "LATO-B.ST",
       "name": "Latour B",
+      "sector": "Finans"
+    },
+    {
+      "ticker": "AZA.ST",
+      "name": "Avanza Bank",
       "sector": "Finans"
     },
     {
@@ -262,14 +262,14 @@
       "sector": "Fastighet"
     },
     {
-      "ticker": "KINV-B.ST",
-      "name": "Kinnevik B",
-      "sector": "Finans"
-    },
-    {
       "ticker": "THULE.ST",
       "name": "Thule Group",
       "sector": "Sallankopsvaror"
+    },
+    {
+      "ticker": "KINV-B.ST",
+      "name": "Kinnevik B",
+      "sector": "Finans"
     },
     {
       "ticker": "HOLM-B.ST",
@@ -277,14 +277,14 @@
       "sector": "Material"
     },
     {
-      "ticker": "SWEC-B.ST",
-      "name": "Sweco B",
-      "sector": "Industri"
-    },
-    {
       "ticker": "TRUE-B.ST",
       "name": "Truecaller B",
       "sector": "Teknik"
+    },
+    {
+      "ticker": "SWEC-B.ST",
+      "name": "Sweco B",
+      "sector": "Industri"
     },
     {
       "ticker": "WIHL.ST",
