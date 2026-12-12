@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "members": [
     {
       "ticker": "INVE-B.ST",
@@ -35,11 +35,6 @@
       "ticker": "AZN.ST",
       "name": "AstraZeneca",
       "sector": "Halsovard"
-    },
-    {
-      "ticker": "ABB.ST",
-      "name": "ABB",
-      "sector": "Industri"
     },
     {
       "ticker": "SWED-A.ST",
@@ -300,10 +295,15 @@
       "ticker": "FABG.ST",
       "name": "Fabege",
       "sector": "Fastighet"
+    },
+    {
+      "ticker": "AFRY.ST",
+      "name": "AFRY",
+      "sector": "Industri"
     }
   ],
   "excluded": [
-    "AFRY.ST",
+    "ABB.ST",
     "DOM.ST",
     "HUSQ-B.ST",
     "INSTAL.ST",

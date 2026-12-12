@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-12",
+  "n_positions": 1,
+  "hit_rate": 0.0,
+  "avg_signed_return_pct": 0.0,
+  "benchmark_return_pct": null,
+  "equity": 995171.54,
+  "filled": [],
+  "rejected": [],
+  "closed_trades": [],
+  "detail": [
+    {
+      "ticker": "HUSQ-B.ST",
+      "name": "Husqvarna B",
+      "direction": "short",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -0.0,
+      "hit": false
+    }
+  ],
+  "ic": {}
+}
