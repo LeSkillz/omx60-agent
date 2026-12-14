@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-14",
   "members": [
     {
       "ticker": "INVE-B.ST",
@@ -35,6 +35,11 @@
       "ticker": "AZN.ST",
       "name": "AstraZeneca",
       "sector": "Halsovard"
+    },
+    {
+      "ticker": "ABB.ST",
+      "name": "ABB",
+      "sector": "Industri"
     },
     {
       "ticker": "SWED-A.ST",
@@ -87,14 +92,14 @@
       "sector": "Dagligvaror"
     },
     {
-      "ticker": "TELIA.ST",
-      "name": "Telia",
-      "sector": "Telekom"
-    },
-    {
       "ticker": "EPI-A.ST",
       "name": "Epiroc A",
       "sector": "Industri"
+    },
+    {
+      "ticker": "TELIA.ST",
+      "name": "Telia",
+      "sector": "Telekom"
     },
     {
       "ticker": "NDA-SE.ST",
@@ -167,13 +172,13 @@
       "sector": "Industri"
     },
     {
-      "ticker": "LIFCO-B.ST",
-      "name": "Lifco B",
+      "ticker": "BEIJ-B.ST",
+      "name": "Beijer Ref B",
       "sector": "Industri"
     },
     {
-      "ticker": "BEIJ-B.ST",
-      "name": "Beijer Ref B",
+      "ticker": "LIFCO-B.ST",
+      "name": "Lifco B",
       "sector": "Industri"
     },
     {
@@ -295,15 +300,10 @@
       "ticker": "FABG.ST",
       "name": "Fabege",
       "sector": "Fastighet"
-    },
-    {
-      "ticker": "AFRY.ST",
-      "name": "AFRY",
-      "sector": "Industri"
     }
   ],
   "excluded": [
-    "ABB.ST",
+    "AFRY.ST",
     "DOM.ST",
     "HUSQ-B.ST",
     "INSTAL.ST",
