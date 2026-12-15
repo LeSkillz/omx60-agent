@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "members": [
     {
       "ticker": "INVE-B.ST",
@@ -47,9 +47,9 @@
       "sector": "Finans"
     },
     {
-      "ticker": "SHB-A.ST",
-      "name": "Handelsbanken A",
-      "sector": "Finans"
+      "ticker": "ERIC-B.ST",
+      "name": "Ericsson B",
+      "sector": "Teknik"
     },
     {
       "ticker": "ASSA-B.ST",
@@ -62,9 +62,9 @@
       "sector": "Finans"
     },
     {
-      "ticker": "ERIC-B.ST",
-      "name": "Ericsson B",
-      "sector": "Teknik"
+      "ticker": "SHB-A.ST",
+      "name": "Handelsbanken A",
+      "sector": "Finans"
     },
     {
       "ticker": "SEB-A.ST",
@@ -92,11 +92,6 @@
       "sector": "Dagligvaror"
     },
     {
-      "ticker": "EPI-A.ST",
-      "name": "Epiroc A",
-      "sector": "Industri"
-    },
-    {
       "ticker": "TELIA.ST",
       "name": "Telia",
       "sector": "Telekom"
@@ -112,6 +107,11 @@
       "sector": "Industri"
     },
     {
+      "ticker": "EPI-A.ST",
+      "name": "Epiroc A",
+      "sector": "Industri"
+    },
+    {
       "ticker": "SKF-B.ST",
       "name": "SKF B",
       "sector": "Industri"
@@ -119,11 +119,6 @@
     {
       "ticker": "SKA-B.ST",
       "name": "Skanska B",
-      "sector": "Industri"
-    },
-    {
-      "ticker": "NIBE-B.ST",
-      "name": "NIBE B",
       "sector": "Industri"
     },
     {
@@ -144,6 +139,11 @@
     {
       "ticker": "SECU-B.ST",
       "name": "Securitas B",
+      "sector": "Industri"
+    },
+    {
+      "ticker": "NIBE-B.ST",
+      "name": "NIBE B",
       "sector": "Industri"
     },
     {
@@ -187,14 +187,14 @@
       "sector": "Industri"
     },
     {
-      "ticker": "AAK.ST",
-      "name": "AAK",
-      "sector": "Dagligvaror"
-    },
-    {
       "ticker": "BALD-B.ST",
       "name": "Balder B",
       "sector": "Fastighet"
+    },
+    {
+      "ticker": "AAK.ST",
+      "name": "AAK",
+      "sector": "Dagligvaror"
     },
     {
       "ticker": "GETI-B.ST",
@@ -212,11 +212,6 @@
       "sector": "Industri"
     },
     {
-      "ticker": "AZA.ST",
-      "name": "Avanza Bank",
-      "sector": "Finans"
-    },
-    {
       "ticker": "LATO-B.ST",
       "name": "Latour B",
       "sector": "Finans"
@@ -227,19 +222,14 @@
       "sector": "Industri"
     },
     {
-      "ticker": "ELUX-B.ST",
-      "name": "Electrolux B",
-      "sector": "Sallankopsvaror"
-    },
-    {
       "ticker": "VOLCAR-B.ST",
       "name": "Volvo Car B",
       "sector": "Sallankopsvaror"
     },
     {
-      "ticker": "AXFO.ST",
-      "name": "Axfood",
-      "sector": "Dagligvaror"
+      "ticker": "ELUX-B.ST",
+      "name": "Electrolux B",
+      "sector": "Sallankopsvaror"
     },
     {
       "ticker": "LUND-B.ST",
@@ -247,19 +237,14 @@
       "sector": "Finans"
     },
     {
+      "ticker": "AXFO.ST",
+      "name": "Axfood",
+      "sector": "Dagligvaror"
+    },
+    {
       "ticker": "SINCH.ST",
       "name": "Sinch",
       "sector": "Teknik"
-    },
-    {
-      "ticker": "BILL.ST",
-      "name": "Billerud",
-      "sector": "Material"
-    },
-    {
-      "ticker": "SAGA-B.ST",
-      "name": "Sagax B",
-      "sector": "Fastighet"
     },
     {
       "ticker": "THULE.ST",
@@ -267,9 +252,14 @@
       "sector": "Sallankopsvaror"
     },
     {
-      "ticker": "KINV-B.ST",
-      "name": "Kinnevik B",
-      "sector": "Finans"
+      "ticker": "SAGA-B.ST",
+      "name": "Sagax B",
+      "sector": "Fastighet"
+    },
+    {
+      "ticker": "BILL.ST",
+      "name": "Billerud",
+      "sector": "Material"
     },
     {
       "ticker": "HOLM-B.ST",
@@ -277,19 +267,24 @@
       "sector": "Material"
     },
     {
+      "ticker": "KINV-B.ST",
+      "name": "Kinnevik B",
+      "sector": "Finans"
+    },
+    {
       "ticker": "WIHL.ST",
       "name": "Wihlborgs",
       "sector": "Fastighet"
     },
     {
-      "ticker": "TRUE-B.ST",
-      "name": "Truecaller B",
-      "sector": "Teknik"
-    },
-    {
       "ticker": "SWEC-B.ST",
       "name": "Sweco B",
       "sector": "Industri"
+    },
+    {
+      "ticker": "TRUE-B.ST",
+      "name": "Truecaller B",
+      "sector": "Teknik"
     },
     {
       "ticker": "ALLEI.ST",
@@ -300,10 +295,15 @@
       "ticker": "FABG.ST",
       "name": "Fabege",
       "sector": "Fastighet"
+    },
+    {
+      "ticker": "AFRY.ST",
+      "name": "AFRY",
+      "sector": "Industri"
     }
   ],
   "excluded": [
-    "AFRY.ST",
+    "AZA.ST",
     "DOM.ST",
     "HUSQ-B.ST",
     "INSTAL.ST",
