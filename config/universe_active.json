@@ -12,14 +12,14 @@
       "sector": "Industri"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden",
-      "sector": "Material"
-    },
-    {
       "ticker": "ATCO-A.ST",
       "name": "Atlas Copco A",
       "sector": "Industri"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden",
+      "sector": "Material"
     },
     {
       "ticker": "SAAB-B.ST",
@@ -47,23 +47,23 @@
       "sector": "Finans"
     },
     {
-      "ticker": "ERIC-B.ST",
-      "name": "Ericsson B",
-      "sector": "Teknik"
-    },
-    {
       "ticker": "ASSA-B.ST",
       "name": "Assa Abloy B",
       "sector": "Industri"
     },
     {
-      "ticker": "EQT.ST",
-      "name": "EQT",
-      "sector": "Finans"
+      "ticker": "ERIC-B.ST",
+      "name": "Ericsson B",
+      "sector": "Teknik"
     },
     {
       "ticker": "SHB-A.ST",
       "name": "Handelsbanken A",
+      "sector": "Finans"
+    },
+    {
+      "ticker": "EQT.ST",
+      "name": "EQT",
       "sector": "Finans"
     },
     {
@@ -92,19 +92,14 @@
       "sector": "Dagligvaror"
     },
     {
-      "ticker": "TELIA.ST",
-      "name": "Telia",
-      "sector": "Telekom"
-    },
-    {
       "ticker": "NDA-SE.ST",
       "name": "Nordea",
       "sector": "Finans"
     },
     {
-      "ticker": "ATCO-B.ST",
-      "name": "Atlas Copco B",
-      "sector": "Industri"
+      "ticker": "TELIA.ST",
+      "name": "Telia",
+      "sector": "Telekom"
     },
     {
       "ticker": "EPI-A.ST",
@@ -114,6 +109,11 @@
     {
       "ticker": "SKF-B.ST",
       "name": "SKF B",
+      "sector": "Industri"
+    },
+    {
+      "ticker": "ATCO-B.ST",
+      "name": "Atlas Copco B",
       "sector": "Industri"
     },
     {
@@ -142,14 +142,14 @@
       "sector": "Industri"
     },
     {
-      "ticker": "NIBE-B.ST",
-      "name": "NIBE B",
-      "sector": "Industri"
-    },
-    {
       "ticker": "TEL2-B.ST",
       "name": "Tele2 B",
       "sector": "Telekom"
+    },
+    {
+      "ticker": "NIBE-B.ST",
+      "name": "NIBE B",
+      "sector": "Industri"
     },
     {
       "ticker": "SSAB-B.ST",
@@ -187,14 +187,14 @@
       "sector": "Industri"
     },
     {
+      "ticker": "AAK.ST",
+      "name": "AAK",
+      "sector": "Dagligvaror"
+    },
+    {
       "ticker": "BALD-B.ST",
       "name": "Balder B",
       "sector": "Fastighet"
-    },
-    {
-      "ticker": "GETI-B.ST",
-      "name": "Getinge B",
-      "sector": "Halsovard"
     },
     {
       "ticker": "SAVE.ST",
@@ -202,8 +202,13 @@
       "sector": "Finans"
     },
     {
-      "ticker": "EPI-B.ST",
-      "name": "Epiroc B",
+      "ticker": "GETI-B.ST",
+      "name": "Getinge B",
+      "sector": "Halsovard"
+    },
+    {
+      "ticker": "INDT.ST",
+      "name": "Indutrade",
       "sector": "Industri"
     },
     {
@@ -212,19 +217,19 @@
       "sector": "Finans"
     },
     {
-      "ticker": "AZA.ST",
-      "name": "Avanza Bank",
-      "sector": "Finans"
-    },
-    {
-      "ticker": "INDT.ST",
-      "name": "Indutrade",
+      "ticker": "EPI-B.ST",
+      "name": "Epiroc B",
       "sector": "Industri"
     },
     {
       "ticker": "VOLCAR-B.ST",
       "name": "Volvo Car B",
       "sector": "Sallankopsvaror"
+    },
+    {
+      "ticker": "AZA.ST",
+      "name": "Avanza Bank",
+      "sector": "Finans"
     },
     {
       "ticker": "ELUX-B.ST",
@@ -252,14 +257,14 @@
       "sector": "Sallankopsvaror"
     },
     {
-      "ticker": "SAGA-B.ST",
-      "name": "Sagax B",
-      "sector": "Fastighet"
-    },
-    {
       "ticker": "BILL.ST",
       "name": "Billerud",
       "sector": "Material"
+    },
+    {
+      "ticker": "SAGA-B.ST",
+      "name": "Sagax B",
+      "sector": "Fastighet"
     },
     {
       "ticker": "HOLM-B.ST",
@@ -295,15 +300,10 @@
       "ticker": "FABG.ST",
       "name": "Fabege",
       "sector": "Fastighet"
-    },
-    {
-      "ticker": "AFRY.ST",
-      "name": "AFRY",
-      "sector": "Industri"
     }
   ],
   "excluded": [
-    "AAK.ST",
+    "AFRY.ST",
     "DOM.ST",
     "HUSQ-B.ST",
     "INSTAL.ST",
