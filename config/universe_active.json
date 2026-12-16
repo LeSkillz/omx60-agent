@@ -192,11 +192,6 @@
       "sector": "Fastighet"
     },
     {
-      "ticker": "AAK.ST",
-      "name": "AAK",
-      "sector": "Dagligvaror"
-    },
-    {
       "ticker": "GETI-B.ST",
       "name": "Getinge B",
       "sector": "Halsovard"
@@ -300,10 +295,15 @@
       "ticker": "FABG.ST",
       "name": "Fabege",
       "sector": "Fastighet"
+    },
+    {
+      "ticker": "AFRY.ST",
+      "name": "AFRY",
+      "sector": "Industri"
     }
   ],
   "excluded": [
-    "AFRY.ST",
+    "AAK.ST",
     "DOM.ST",
     "HUSQ-B.ST",
     "INSTAL.ST",

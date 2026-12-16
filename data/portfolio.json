@@ -32,7 +32,7 @@
       "rationale": "",
       "entry_cost": 127.2,
       "last_close": 32.04,
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "open_pnl": -0.0,
       "open_pnl_pct": -0.0,
       "to_stop_pct": -3.93,
@@ -1019,6 +1019,12 @@
     },
     {
       "date": "2026-12-15",
+      "equity": 995171.54,
+      "cash": 1122370.34,
+      "open_positions": 1
+    },
+    {
+      "date": "2026-12-16",
       "equity": 995171.54,
       "cash": 1122370.34,
       "open_positions": 1

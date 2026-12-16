@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-16",
+  "n_positions": 1,
+  "hit_rate": 0.0,
+  "avg_signed_return_pct": 0.0,
+  "benchmark_return_pct": null,
+  "equity": 995171.54,
+  "filled": [],
+  "rejected": [
+    "ABB.ST (ingen kurs for dagen)",
+    "ELUX-B.ST (ingen kurs for dagen)",
+    "TRUE-B.ST (ingen kurs for dagen)",
+    "TELIA.ST (ingen kurs for dagen)",
+    "SKA-B.ST (ingen kurs for dagen)",
+    "ALLEI.ST (ingen kurs for dagen)",
+    "CAST.ST (ingen kurs for dagen)",
+    "SAAB-B.ST (ingen kurs for dagen)",
+    "BEIJ-B.ST (ingen kurs for dagen)",
+    "EPI-B.ST (ingen kurs for dagen)"
+  ],
+  "closed_trades": [],
+  "detail": [
+    {
+      "ticker": "HUSQ-B.ST",
+      "name": "Husqvarna B",
+      "direction": "short",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -0.0,
+      "hit": false
+    }
+  ],
+  "ic": {}
+}
