@@ -1,25 +1,64 @@
 {
   "date": "2026-12-16",
-  "n_positions": 1,
-  "hit_rate": 0.0,
-  "avg_signed_return_pct": 0.0,
-  "benchmark_return_pct": null,
-  "equity": 995171.54,
-  "filled": [],
-  "rejected": [
-    "ABB.ST (ingen kurs for dagen)",
-    "ELUX-B.ST (ingen kurs for dagen)",
-    "TRUE-B.ST (ingen kurs for dagen)",
-    "TELIA.ST (ingen kurs for dagen)",
-    "SKA-B.ST (ingen kurs for dagen)",
-    "ALLEI.ST (ingen kurs for dagen)",
-    "CAST.ST (ingen kurs for dagen)",
-    "SAAB-B.ST (ingen kurs for dagen)",
-    "BEIJ-B.ST (ingen kurs for dagen)",
-    "EPI-B.ST (ingen kurs for dagen)"
+  "n_positions": 7,
+  "hit_rate": 0.571,
+  "avg_signed_return_pct": 0.158,
+  "benchmark_return_pct": -1.195,
+  "equity": 995487.09,
+  "filled": [
+    "ABB.ST @ 822.20 (154 st, gap -1.1%)",
+    "MTRS.ST @ 129.90 (578 st, gap -0.9%)",
+    "TELIA.ST @ 51.04 (2924 st, gap -0.3%)",
+    "SKA-B.ST @ 313.80 (475 st, gap +0.1%)",
+    "CAST.ST @ 140.75 (1060 st, gap -0.6%)",
+    "SAAB-B.ST @ 720.10 (166 st, gap +1.6%)"
   ],
-  "closed_trades": [],
+  "rejected": [
+    "ALLEI.ST (bruttoexponeringstak)",
+    "TRUE-B.ST (gapade 4.0% i signalens riktning, over taket 2.0%)",
+    "BEIJ-B.ST (bruttoexponeringstak)",
+    "EPI-B.ST (bruttoexponeringstak)",
+    "SWEC-B.ST (bruttoexponeringstak)"
+  ],
+  "closed_trades": [
+    {
+      "signal_date": "2026-12-16",
+      "opened": "2026-12-16",
+      "ticker": "ABB.ST",
+      "name": "ABB",
+      "direction": "short",
+      "horizon": "day",
+      "shares": 154,
+      "entry": 822.2,
+      "score": -0.387,
+      "confidence": 0.471,
+      "components": {
+        "momentum": -0.071,
+        "trend": -0.701,
+        "reversal": 0.049,
+        "volume": -0.463,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "closed": "2026-12-16",
+      "exit": 813.6,
+      "reason": "tid",
+      "pnl_sek": 1072.49,
+      "pnl_pct": 1.046,
+      "held_days": 1
+    }
+  ],
   "detail": [
+    {
+      "ticker": "ABB.ST",
+      "name": "ABB",
+      "direction": "short",
+      "horizon": "day",
+      "status": "stangd (tid)",
+      "signed_return_pct": 1.046,
+      "hit": true
+    },
     {
       "ticker": "HUSQ-B.ST",
       "name": "Husqvarna B",
@@ -28,7 +67,61 @@
       "status": "oppen",
       "signed_return_pct": -0.0,
       "hit": false
+    },
+    {
+      "ticker": "MTRS.ST",
+      "name": "Munters",
+      "direction": "short",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": 0.92,
+      "hit": true
+    },
+    {
+      "ticker": "TELIA.ST",
+      "name": "Telia",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": 0.27,
+      "hit": true
+    },
+    {
+      "ticker": "SKA-B.ST",
+      "name": "Skanska B",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -0.13,
+      "hit": false
+    },
+    {
+      "ticker": "CAST.ST",
+      "name": "Castellum",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": 0.57,
+      "hit": true
+    },
+    {
+      "ticker": "SAAB-B.ST",
+      "name": "Saab B",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -1.57,
+      "hit": false
     }
   ],
-  "ic": {}
+  "ic": {
+    "momentum": 0.05914669783752192,
+    "trend": 0.44170721377032124,
+    "reversal": -0.5742255990648744,
+    "volume": -0.16130917592051433,
+    "fundamental": NaN,
+    "sentiment": NaN,
+    "macro": NaN,
+    "score": 0.37463471654003505
+  }
 }
