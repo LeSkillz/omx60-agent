@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "members": [
     {
       "ticker": "INVE-B.ST",
@@ -217,6 +217,11 @@
       "sector": "Finans"
     },
     {
+      "ticker": "AZA.ST",
+      "name": "Avanza Bank",
+      "sector": "Finans"
+    },
+    {
       "ticker": "INDT.ST",
       "name": "Indutrade",
       "sector": "Industri"
@@ -295,15 +300,10 @@
       "ticker": "FABG.ST",
       "name": "Fabege",
       "sector": "Fastighet"
-    },
-    {
-      "ticker": "AFRY.ST",
-      "name": "AFRY",
-      "sector": "Industri"
     }
   ],
   "excluded": [
-    "AZA.ST",
+    "AFRY.ST",
     "DOM.ST",
     "HUSQ-B.ST",
     "INSTAL.ST",
