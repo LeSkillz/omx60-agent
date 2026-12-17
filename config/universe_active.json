@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "members": [
     {
       "ticker": "INVE-B.ST",
@@ -37,29 +37,24 @@
       "sector": "Halsovard"
     },
     {
-      "ticker": "ABB.ST",
-      "name": "ABB",
-      "sector": "Industri"
-    },
-    {
       "ticker": "SWED-A.ST",
       "name": "Swedbank A",
       "sector": "Finans"
     },
     {
-      "ticker": "ASSA-B.ST",
-      "name": "Assa Abloy B",
+      "ticker": "ABB.ST",
+      "name": "ABB",
       "sector": "Industri"
-    },
-    {
-      "ticker": "ERIC-B.ST",
-      "name": "Ericsson B",
-      "sector": "Teknik"
     },
     {
       "ticker": "SHB-A.ST",
       "name": "Handelsbanken A",
       "sector": "Finans"
+    },
+    {
+      "ticker": "ERIC-B.ST",
+      "name": "Ericsson B",
+      "sector": "Teknik"
     },
     {
       "ticker": "EQT.ST",
@@ -112,14 +107,19 @@
       "sector": "Industri"
     },
     {
-      "ticker": "SKA-B.ST",
-      "name": "Skanska B",
+      "ticker": "ATCO-B.ST",
+      "name": "Atlas Copco B",
       "sector": "Industri"
     },
     {
       "ticker": "CAST.ST",
       "name": "Castellum",
       "sector": "Fastighet"
+    },
+    {
+      "ticker": "SKA-B.ST",
+      "name": "Skanska B",
+      "sector": "Industri"
     },
     {
       "ticker": "ALFA.ST",
@@ -207,19 +207,14 @@
       "sector": "Industri"
     },
     {
-      "ticker": "LATO-B.ST",
-      "name": "Latour B",
-      "sector": "Finans"
-    },
-    {
       "ticker": "EPI-B.ST",
       "name": "Epiroc B",
       "sector": "Industri"
     },
     {
-      "ticker": "VOLCAR-B.ST",
-      "name": "Volvo Car B",
-      "sector": "Sallankopsvaror"
+      "ticker": "LATO-B.ST",
+      "name": "Latour B",
+      "sector": "Finans"
     },
     {
       "ticker": "AZA.ST",
@@ -227,14 +222,19 @@
       "sector": "Finans"
     },
     {
-      "ticker": "ELUX-B.ST",
-      "name": "Electrolux B",
+      "ticker": "VOLCAR-B.ST",
+      "name": "Volvo Car B",
       "sector": "Sallankopsvaror"
     },
     {
       "ticker": "LUND-B.ST",
       "name": "Lundbergforetagen B",
       "sector": "Finans"
+    },
+    {
+      "ticker": "ELUX-B.ST",
+      "name": "Electrolux B",
+      "sector": "Sallankopsvaror"
     },
     {
       "ticker": "AXFO.ST",
@@ -303,7 +303,7 @@
     }
   ],
   "excluded": [
-    "ATCO-B.ST",
+    "ASSA-B.ST",
     "DOM.ST",
     "HUSQ-B.ST",
     "INSTAL.ST",
