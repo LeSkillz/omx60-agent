@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-18",
+  "n_positions": 8,
+  "hit_rate": 0.375,
+  "avg_signed_return_pct": -0.044,
+  "benchmark_return_pct": 1.14,
+  "equity": 996306.35,
+  "filled": [],
+  "rejected": [
+    "SWEC-B.ST (maxantal positioner)",
+    "TELIA.ST (maxantal positioner)",
+    "CAST.ST (maxantal positioner)",
+    "SKA-B.ST (maxantal positioner)",
+    "SAAB-B.ST (maxantal positioner)",
+    "BEIJ-B.ST (maxantal positioner)",
+    "EQT.ST (maxantal positioner)",
+    "INDU-C.ST (maxantal positioner)",
+    "EPI-B.ST (maxantal positioner)"
+  ],
+  "closed_trades": [],
+  "detail": [
+    {
+      "ticker": "HUSQ-B.ST",
+      "name": "Husqvarna B",
+      "direction": "short",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -0.0,
+      "hit": false
+    },
+    {
+      "ticker": "MTRS.ST",
+      "name": "Munters",
+      "direction": "short",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -4.23,
+      "hit": false
+    },
+    {
+      "ticker": "TELIA.ST",
+      "name": "Telia",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": 1.49,
+      "hit": true
+    },
+    {
+      "ticker": "SKA-B.ST",
+      "name": "Skanska B",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": 1.18,
+      "hit": true
+    },
+    {
+      "ticker": "CAST.ST",
+      "name": "Castellum",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -0.5,
+      "hit": false
+    },
+    {
+      "ticker": "SAAB-B.ST",
+      "name": "Saab B",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -1.28,
+      "hit": false
+    },
+    {
+      "ticker": "TRUE-B.ST",
+      "name": "Truecaller B",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": 2.99,
+      "hit": true
+    },
+    {
+      "ticker": "EPI-B.ST",
+      "name": "Epiroc B",
+      "direction": "short",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -0.0,
+      "hit": false
+    }
+  ],
+  "ic": {
+    "momentum": 0.20353891789019427,
+    "trend": 0.1400181198873112,
+    "reversal": -0.2680050848486679,
+    "volume": -0.09938922820655191,
+    "fundamental": NaN,
+    "sentiment": NaN,
+    "macro": NaN,
+    "score": 0.1779687020748433
+  }
+}

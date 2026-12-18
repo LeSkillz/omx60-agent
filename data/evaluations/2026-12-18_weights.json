@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-18",
+  "mean_ic": {
+    "momentum": 0.0163486470615013,
+    "trend": 0.13337871166603513,
+    "reversal": -0.2638802251959454,
+    "volume": -0.008628481083548876,
+    "fundamental": 0.0,
+    "sentiment": 0.0,
+    "macro": 0.0
+  },
+  "note": "Vikter justerade mot uppmatt IC.",
+  "weights_after": {
+    "momentum": 0.3643,
+    "trend": 0.4768,
+    "reversal": 0.0318,
+    "volume": 0.0318,
+    "fundamental": 0.0318,
+    "sentiment": 0.0318,
+    "macro": 0.0318
+  }
+}
