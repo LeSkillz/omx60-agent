@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "members": [
     {
       "ticker": "INVE-B.ST",
@@ -17,14 +17,14 @@
       "sector": "Industri"
     },
     {
-      "ticker": "BOL.ST",
-      "name": "Boliden",
-      "sector": "Material"
-    },
-    {
       "ticker": "SAAB-B.ST",
       "name": "Saab B",
       "sector": "Industri"
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden",
+      "sector": "Material"
     },
     {
       "ticker": "SAND.ST",
@@ -32,19 +32,24 @@
       "sector": "Industri"
     },
     {
-      "ticker": "AZN.ST",
-      "name": "AstraZeneca",
-      "sector": "Halsovard"
-    },
-    {
       "ticker": "SWED-A.ST",
       "name": "Swedbank A",
       "sector": "Finans"
     },
     {
+      "ticker": "AZN.ST",
+      "name": "AstraZeneca",
+      "sector": "Halsovard"
+    },
+    {
       "ticker": "ASSA-B.ST",
       "name": "Assa Abloy B",
       "sector": "Industri"
+    },
+    {
+      "ticker": "ERIC-B.ST",
+      "name": "Ericsson B",
+      "sector": "Teknik"
     },
     {
       "ticker": "SHB-A.ST",
@@ -55,11 +60,6 @@
       "ticker": "ABB.ST",
       "name": "ABB",
       "sector": "Industri"
-    },
-    {
-      "ticker": "ERIC-B.ST",
-      "name": "Ericsson B",
-      "sector": "Teknik"
     },
     {
       "ticker": "EQT.ST",
@@ -132,6 +132,11 @@
       "sector": "Industri"
     },
     {
+      "ticker": "SECU-B.ST",
+      "name": "Securitas B",
+      "sector": "Industri"
+    },
+    {
       "ticker": "SCA-B.ST",
       "name": "SCA B",
       "sector": "Material"
@@ -140,11 +145,6 @@
       "ticker": "TEL2-B.ST",
       "name": "Tele2 B",
       "sector": "Telekom"
-    },
-    {
-      "ticker": "SECU-B.ST",
-      "name": "Securitas B",
-      "sector": "Industri"
     },
     {
       "ticker": "NIBE-B.ST",
@@ -297,14 +297,14 @@
       "sector": "Material"
     },
     {
-      "ticker": "AFRY.ST",
-      "name": "AFRY",
-      "sector": "Industri"
+      "ticker": "FABG.ST",
+      "name": "Fabege",
+      "sector": "Fastighet"
     }
   ],
   "excluded": [
+    "AFRY.ST",
     "DOM.ST",
-    "FABG.ST",
     "HUSQ-B.ST",
     "INSTAL.ST",
     "JM.ST",
