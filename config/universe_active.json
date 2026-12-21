@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-21",
   "members": [
     {
       "ticker": "INVE-B.ST",
@@ -32,24 +32,24 @@
       "sector": "Finans"
     },
     {
-      "ticker": "SAND.ST",
-      "name": "Sandvik",
-      "sector": "Industri"
-    },
-    {
       "ticker": "AZN.ST",
       "name": "AstraZeneca",
       "sector": "Halsovard"
     },
     {
-      "ticker": "ASSA-B.ST",
-      "name": "Assa Abloy B",
+      "ticker": "SAND.ST",
+      "name": "Sandvik",
       "sector": "Industri"
     },
     {
       "ticker": "ERIC-B.ST",
       "name": "Ericsson B",
       "sector": "Teknik"
+    },
+    {
+      "ticker": "ASSA-B.ST",
+      "name": "Assa Abloy B",
+      "sector": "Industri"
     },
     {
       "ticker": "SHB-A.ST",
@@ -102,6 +102,11 @@
       "sector": "Telekom"
     },
     {
+      "ticker": "CAST.ST",
+      "name": "Castellum",
+      "sector": "Fastighet"
+    },
+    {
       "ticker": "EPI-A.ST",
       "name": "Epiroc A",
       "sector": "Industri"
@@ -115,11 +120,6 @@
       "ticker": "ATCO-B.ST",
       "name": "Atlas Copco B",
       "sector": "Industri"
-    },
-    {
-      "ticker": "CAST.ST",
-      "name": "Castellum",
-      "sector": "Fastighet"
     },
     {
       "ticker": "SKA-B.ST",
@@ -157,14 +157,14 @@
       "sector": "Material"
     },
     {
-      "ticker": "INDU-C.ST",
-      "name": "Industrivarden C",
-      "sector": "Finans"
-    },
-    {
       "ticker": "ADDT-B.ST",
       "name": "Addtech B",
       "sector": "Industri"
+    },
+    {
+      "ticker": "INDU-C.ST",
+      "name": "Industrivarden C",
+      "sector": "Finans"
     },
     {
       "ticker": "TREL-B.ST",
@@ -197,14 +197,14 @@
       "sector": "Industri"
     },
     {
-      "ticker": "GETI-B.ST",
-      "name": "Getinge B",
-      "sector": "Halsovard"
-    },
-    {
       "ticker": "SAVE.ST",
       "name": "Nordnet",
       "sector": "Finans"
+    },
+    {
+      "ticker": "GETI-B.ST",
+      "name": "Getinge B",
+      "sector": "Halsovard"
     },
     {
       "ticker": "INDT.ST",
@@ -227,13 +227,13 @@
       "sector": "Sallankopsvaror"
     },
     {
-      "ticker": "AZA.ST",
-      "name": "Avanza Bank",
+      "ticker": "LUND-B.ST",
+      "name": "Lundbergforetagen B",
       "sector": "Finans"
     },
     {
-      "ticker": "LUND-B.ST",
-      "name": "Lundbergforetagen B",
+      "ticker": "AZA.ST",
+      "name": "Avanza Bank",
       "sector": "Finans"
     },
     {
@@ -252,11 +252,6 @@
       "sector": "Sallankopsvaror"
     },
     {
-      "ticker": "SINCH.ST",
-      "name": "Sinch",
-      "sector": "Teknik"
-    },
-    {
       "ticker": "BILL.ST",
       "name": "Billerud",
       "sector": "Material"
@@ -272,19 +267,24 @@
       "sector": "Material"
     },
     {
+      "ticker": "SINCH.ST",
+      "name": "Sinch",
+      "sector": "Teknik"
+    },
+    {
       "ticker": "KINV-B.ST",
       "name": "Kinnevik B",
       "sector": "Finans"
     },
     {
-      "ticker": "WIHL.ST",
-      "name": "Wihlborgs",
-      "sector": "Fastighet"
-    },
-    {
       "ticker": "SWEC-B.ST",
       "name": "Sweco B",
       "sector": "Industri"
+    },
+    {
+      "ticker": "WIHL.ST",
+      "name": "Wihlborgs",
+      "sector": "Fastighet"
     },
     {
       "ticker": "TRUE-B.ST",
