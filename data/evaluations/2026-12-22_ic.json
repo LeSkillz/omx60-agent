@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-22",
+  "signal_file": "2026-12-22_scores.csv",
+  "n": 60,
+  "ic": {
+    "momentum": 0.05565512163806951,
+    "trend": 0.18700820440255456,
+    "reversal": -0.1828866752979399,
+    "volume": 0.31884299590456716,
+    "fundamental": NaN,
+    "sentiment": NaN,
+    "macro": NaN,
+    "score": 0.17560677421497722
+  }
+}

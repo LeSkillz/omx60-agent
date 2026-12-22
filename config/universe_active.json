@@ -52,13 +52,13 @@
       "sector": "Industri"
     },
     {
-      "ticker": "EQT.ST",
-      "name": "EQT",
+      "ticker": "SHB-A.ST",
+      "name": "Handelsbanken A",
       "sector": "Finans"
     },
     {
-      "ticker": "SHB-A.ST",
-      "name": "Handelsbanken A",
+      "ticker": "EQT.ST",
+      "name": "EQT",
       "sector": "Finans"
     },
     {
@@ -107,6 +107,11 @@
       "sector": "Fastighet"
     },
     {
+      "ticker": "EPI-A.ST",
+      "name": "Epiroc A",
+      "sector": "Industri"
+    },
+    {
       "ticker": "ATCO-B.ST",
       "name": "Atlas Copco B",
       "sector": "Industri"
@@ -114,11 +119,6 @@
     {
       "ticker": "SKF-B.ST",
       "name": "SKF B",
-      "sector": "Industri"
-    },
-    {
-      "ticker": "EPI-A.ST",
-      "name": "Epiroc A",
       "sector": "Industri"
     },
     {
@@ -132,14 +132,14 @@
       "sector": "Industri"
     },
     {
-      "ticker": "SECU-B.ST",
-      "name": "Securitas B",
-      "sector": "Industri"
-    },
-    {
       "ticker": "TEL2-B.ST",
       "name": "Tele2 B",
       "sector": "Telekom"
+    },
+    {
+      "ticker": "SECU-B.ST",
+      "name": "Securitas B",
+      "sector": "Industri"
     },
     {
       "ticker": "SCA-B.ST",
@@ -227,13 +227,13 @@
       "sector": "Sallankopsvaror"
     },
     {
-      "ticker": "LUND-B.ST",
-      "name": "Lundbergforetagen B",
+      "ticker": "AZA.ST",
+      "name": "Avanza Bank",
       "sector": "Finans"
     },
     {
-      "ticker": "AZA.ST",
-      "name": "Avanza Bank",
+      "ticker": "LUND-B.ST",
+      "name": "Lundbergforetagen B",
       "sector": "Finans"
     },
     {

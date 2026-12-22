@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-22",
+  "n_positions": 8,
+  "hit_rate": 0.625,
+  "avg_signed_return_pct": 1.287,
+  "benchmark_return_pct": 0.482,
+  "equity": 1009584.86,
+  "filled": [],
+  "rejected": [
+    "CAST.ST (maxantal positioner)",
+    "AFRY.ST (maxantal positioner)",
+    "EPI-A.ST (maxantal positioner)",
+    "ELUX-B.ST (maxantal positioner)",
+    "TELIA.ST (maxantal positioner)",
+    "SAAB-B.ST (maxantal positioner)",
+    "SKA-B.ST (maxantal positioner)",
+    "EVO.ST (maxantal positioner)",
+    "EQT.ST (maxantal positioner)",
+    "SECU-B.ST (maxantal positioner)",
+    "SAGA-B.ST (maxantal positioner)"
+  ],
+  "closed_trades": [
+    {
+      "signal_date": "2026-12-16",
+      "opened": "2026-12-16",
+      "ticker": "MTRS.ST",
+      "name": "Munters",
+      "direction": "short",
+      "horizon": "week",
+      "shares": 578,
+      "entry": 129.9,
+      "score": -0.588,
+      "confidence": 0.471,
+      "components": {
+        "momentum": -0.373,
+        "trend": -0.888,
+        "reversal": 0.429,
+        "volume": -0.56,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "closed": "2026-12-22",
+      "exit": 135.6,
+      "reason": "tid",
+      "pnl_sek": -3448.06,
+      "pnl_pct": -4.388,
+      "held_days": 5
+    },
+    {
+      "signal_date": "2026-12-16",
+      "opened": "2026-12-16",
+      "ticker": "TELIA.ST",
+      "name": "Telia",
+      "direction": "long",
+      "horizon": "week",
+      "shares": 2924,
+      "entry": 51.04,
+      "score": 0.541,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.441,
+        "trend": 0.755,
+        "reversal": -0.423,
+        "volume": 0.067,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "closed": "2026-12-22",
+      "exit": 52.84,
+      "reason": "tid",
+      "pnl_sek": 4959.46,
+      "pnl_pct": 3.527,
+      "held_days": 5
+    },
+    {
+      "signal_date": "2026-12-16",
+      "opened": "2026-12-16",
+      "ticker": "SKA-B.ST",
+      "name": "Skanska B",
+      "direction": "long",
+      "horizon": "week",
+      "shares": 475,
+      "entry": 313.8,
+      "score": 0.529,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.429,
+        "trend": 0.728,
+        "reversal": -0.143,
+        "volume": 0.246,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "closed": "2026-12-22",
+      "exit": 326.39,
+      "reason": "mal",
+      "pnl_sek": 5676.16,
+      "pnl_pct": 4.012,
+      "held_days": 5
+    },
+    {
+      "signal_date": "2026-12-16",
+      "opened": "2026-12-16",
+      "ticker": "CAST.ST",
+      "name": "Castellum",
+      "direction": "long",
+      "horizon": "week",
+      "shares": 1060,
+      "entry": 140.75,
+      "score": 0.524,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.359,
+        "trend": 0.765,
+        "reversal": -0.739,
+        "volume": 0.806,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "closed": "2026-12-22",
+      "exit": 140.9,
+      "reason": "tid",
+      "pnl_sek": -139.55,
+      "pnl_pct": 0.107,
+      "held_days": 5
+    },
+    {
+      "signal_date": "2026-12-16",
+      "opened": "2026-12-16",
+      "ticker": "SAAB-B.ST",
+      "name": "Saab B",
+      "direction": "long",
+      "horizon": "week",
+      "shares": 166,
+      "entry": 720.1,
+      "score": 0.493,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.339,
+        "trend": 0.731,
+        "reversal": -0.445,
+        "volume": 0.292,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "closed": "2026-12-22",
+      "exit": 740.7,
+      "reason": "tid",
+      "pnl_sek": 3177.11,
+      "pnl_pct": 2.861,
+      "held_days": 5
+    }
+  ],
+  "detail": [
+    {
+      "ticker": "MTRS.ST",
+      "name": "Munters",
+      "direction": "short",
+      "horizon": "week",
+      "status": "stangd (tid)",
+      "signed_return_pct": -4.388,
+      "hit": false
+    },
+    {
+      "ticker": "TELIA.ST",
+      "name": "Telia",
+      "direction": "long",
+      "horizon": "week",
+      "status": "stangd (tid)",
+      "signed_return_pct": 3.527,
+      "hit": true
+    },
+    {
+      "ticker": "SKA-B.ST",
+      "name": "Skanska B",
+      "direction": "long",
+      "horizon": "week",
+      "status": "stangd (mal)",
+      "signed_return_pct": 4.012,
+      "hit": true
+    },
+    {
+      "ticker": "CAST.ST",
+      "name": "Castellum",
+      "direction": "long",
+      "horizon": "week",
+      "status": "stangd (tid)",
+      "signed_return_pct": 0.107,
+      "hit": true
+    },
+    {
+      "ticker": "SAAB-B.ST",
+      "name": "Saab B",
+      "direction": "long",
+      "horizon": "week",
+      "status": "stangd (tid)",
+      "signed_return_pct": 2.861,
+      "hit": true
+    },
+    {
+      "ticker": "HUSQ-B.ST",
+      "name": "Husqvarna B",
+      "direction": "short",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -0.0,
+      "hit": false
+    },
+    {
+      "ticker": "TRUE-B.ST",
+      "name": "Truecaller B",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": 4.18,
+      "hit": true
+    },
+    {
+      "ticker": "EPI-B.ST",
+      "name": "Epiroc B",
+      "direction": "short",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -0.0,
+      "hit": false
+    }
+  ],
+  "ic": {
+    "momentum": 0.05565512163806951,
+    "trend": 0.18700820440255456,
+    "reversal": -0.1828866752979399,
+    "volume": 0.31884299590456716,
+    "fundamental": NaN,
+    "sentiment": NaN,
+    "macro": NaN,
+    "score": 0.17560677421497722
+  }
+}
