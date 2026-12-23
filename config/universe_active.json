@@ -17,6 +17,11 @@
       "sector": "Industri"
     },
     {
+      "ticker": "ATCO-A.ST",
+      "name": "Atlas Copco A",
+      "sector": "Industri"
+    },
+    {
       "ticker": "BOL.ST",
       "name": "Boliden",
       "sector": "Material"
@@ -37,13 +42,13 @@
       "sector": "Halsovard"
     },
     {
-      "ticker": "SAND.ST",
-      "name": "Sandvik",
+      "ticker": "ASSA-B.ST",
+      "name": "Assa Abloy B",
       "sector": "Industri"
     },
     {
-      "ticker": "ASSA-B.ST",
-      "name": "Assa Abloy B",
+      "ticker": "SAND.ST",
+      "name": "Sandvik",
       "sector": "Industri"
     },
     {
@@ -197,14 +202,14 @@
       "sector": "Industri"
     },
     {
-      "ticker": "SAVE.ST",
-      "name": "Nordnet",
-      "sector": "Finans"
-    },
-    {
       "ticker": "GETI-B.ST",
       "name": "Getinge B",
       "sector": "Halsovard"
+    },
+    {
+      "ticker": "SAVE.ST",
+      "name": "Nordnet",
+      "sector": "Finans"
     },
     {
       "ticker": "EPI-B.ST",
@@ -287,24 +292,19 @@
       "sector": "Industri"
     },
     {
-      "ticker": "ALLEI.ST",
-      "name": "Alleima",
-      "sector": "Material"
-    },
-    {
       "ticker": "TRUE-B.ST",
       "name": "Truecaller B",
       "sector": "Teknik"
     },
     {
-      "ticker": "FABG.ST",
-      "name": "Fabege",
-      "sector": "Fastighet"
+      "ticker": "ALLEI.ST",
+      "name": "Alleima",
+      "sector": "Material"
     }
   ],
   "excluded": [
-    "ATCO-A.ST",
     "DOM.ST",
+    "FABG.ST",
     "HUSQ-B.ST",
     "INSTAL.ST",
     "JM.ST",

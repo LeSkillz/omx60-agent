@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-23",
+  "n_positions": 7,
+  "hit_rate": 0.714,
+  "avg_signed_return_pct": 0.711,
+  "benchmark_return_pct": 1.37,
+  "equity": 1009958.52,
+  "filled": [
+    "CAST.ST @ 140.95 (1074 st, gap -0.7%)",
+    "ESSITY-B.ST @ 291.90 (518 st, gap -0.6%)",
+    "SWEC-B.ST @ 149.20 (1014 st, gap -0.2%)",
+    "TELIA.ST @ 52.96 (2859 st, gap -0.7%)"
+  ],
+  "rejected": [
+    "EVO.ST (bruttoexponeringstak)",
+    "SAAB-B.ST (bruttoexponeringstak)",
+    "SKA-B.ST (bruttoexponeringstak)",
+    "INVE-B.ST (bruttoexponeringstak)",
+    "SECU-B.ST (bruttoexponeringstak)"
+  ],
+  "closed_trades": [
+    {
+      "signal_date": "2026-12-17",
+      "opened": "2026-12-17",
+      "ticker": "TRUE-B.ST",
+      "name": "Truecaller B",
+      "direction": "long",
+      "horizon": "week",
+      "shares": 2619,
+      "entry": 30.4,
+      "score": 0.624,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.656,
+        "trend": 0.759,
+        "reversal": -0.932,
+        "volume": 0.011,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "closed": "2026-12-23",
+      "exit": 31.59,
+      "reason": "tid",
+      "pnl_sek": 2954.26,
+      "pnl_pct": 3.914,
+      "held_days": 5
+    },
+    {
+      "signal_date": "2026-12-17",
+      "opened": "2026-12-17",
+      "ticker": "EPI-B.ST",
+      "name": "Epiroc B",
+      "direction": "short",
+      "horizon": "week",
+      "shares": 654,
+      "entry": 200.0,
+      "score": -0.375,
+      "confidence": 0.471,
+      "components": {
+        "momentum": -0.156,
+        "trend": -0.639,
+        "reversal": 0.15,
+        "volume": -0.176,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "closed": "2026-12-23",
+      "exit": 202.4,
+      "reason": "tid",
+      "pnl_sek": -1832.77,
+      "pnl_pct": -1.2,
+      "held_days": 5
+    },
+    {
+      "signal_date": "2026-12-23",
+      "opened": "2026-12-23",
+      "ticker": "CAST.ST",
+      "name": "Castellum",
+      "direction": "long",
+      "horizon": "day",
+      "shares": 1074,
+      "entry": 140.95,
+      "score": 0.495,
+      "confidence": 0.564,
+      "components": {
+        "momentum": 0.323,
+        "trend": 0.724,
+        "reversal": 0.208,
+        "volume": 0.63,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "closed": "2026-12-23",
+      "exit": 141.8,
+      "reason": "tid",
+      "pnl_sek": 609.23,
+      "pnl_pct": 0.603,
+      "held_days": 1
+    },
+    {
+      "signal_date": "2026-12-23",
+      "opened": "2026-12-23",
+      "ticker": "ESSITY-B.ST",
+      "name": "Essity B",
+      "direction": "long",
+      "horizon": "day",
+      "shares": 518,
+      "entry": 291.9,
+      "score": 0.411,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.152,
+        "trend": 0.713,
+        "reversal": 0.393,
+        "volume": -0.05,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "closed": "2026-12-23",
+      "exit": 293.3,
+      "reason": "tid",
+      "pnl_sek": 422.06,
+      "pnl_pct": 0.48,
+      "held_days": 1
+    },
+    {
+      "signal_date": "2026-12-23",
+      "opened": "2026-12-23",
+      "ticker": "SWEC-B.ST",
+      "name": "Sweco B",
+      "direction": "long",
+      "horizon": "day",
+      "shares": 1014,
+      "entry": 149.2,
+      "score": 0.397,
+      "confidence": 0.471,
+      "components": {
+        "momentum": -0.009,
+        "trend": 0.724,
+        "reversal": 0.001,
+        "volume": 0.762,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "closed": "2026-12-23",
+      "exit": 149.5,
+      "reason": "tid",
+      "pnl_sek": 1.32,
+      "pnl_pct": 0.201,
+      "held_days": 1
+    }
+  ],
+  "detail": [
+    {
+      "ticker": "TRUE-B.ST",
+      "name": "Truecaller B",
+      "direction": "long",
+      "horizon": "week",
+      "status": "stangd (tid)",
+      "signed_return_pct": 3.914,
+      "hit": true
+    },
+    {
+      "ticker": "EPI-B.ST",
+      "name": "Epiroc B",
+      "direction": "short",
+      "horizon": "week",
+      "status": "stangd (tid)",
+      "signed_return_pct": -1.2,
+      "hit": false
+    },
+    {
+      "ticker": "CAST.ST",
+      "name": "Castellum",
+      "direction": "long",
+      "horizon": "day",
+      "status": "stangd (tid)",
+      "signed_return_pct": 0.603,
+      "hit": true
+    },
+    {
+      "ticker": "ESSITY-B.ST",
+      "name": "Essity B",
+      "direction": "long",
+      "horizon": "day",
+      "status": "stangd (tid)",
+      "signed_return_pct": 0.48,
+      "hit": true
+    },
+    {
+      "ticker": "SWEC-B.ST",
+      "name": "Sweco B",
+      "direction": "long",
+      "horizon": "day",
+      "status": "stangd (tid)",
+      "signed_return_pct": 0.201,
+      "hit": true
+    },
+    {
+      "ticker": "HUSQ-B.ST",
+      "name": "Husqvarna B",
+      "direction": "short",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -0.0,
+      "hit": false
+    },
+    {
+      "ticker": "TELIA.ST",
+      "name": "Telia",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": 0.98,
+      "hit": true
+    }
+  ],
+  "ic": {
+    "momentum": 0.025832846288720044,
+    "trend": -0.0770123083785467,
+    "reversal": -0.12326125073056696,
+    "volume": -0.26300409117475165,
+    "fundamental": NaN,
+    "sentiment": NaN,
+    "macro": NaN,
+    "score": -0.007422559906487427
+  }
+}
