@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "members": [
     {
       "ticker": "INVE-B.ST",
@@ -42,13 +42,13 @@
       "sector": "Halsovard"
     },
     {
-      "ticker": "ASSA-B.ST",
-      "name": "Assa Abloy B",
+      "ticker": "SAND.ST",
+      "name": "Sandvik",
       "sector": "Industri"
     },
     {
-      "ticker": "SAND.ST",
-      "name": "Sandvik",
+      "ticker": "ASSA-B.ST",
+      "name": "Assa Abloy B",
       "sector": "Industri"
     },
     {
