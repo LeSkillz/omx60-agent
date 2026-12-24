@@ -1,5 +1,5 @@
 {
-  "equity": 1009958.52,
+  "equity": 1008471.85,
   "cash": 984258.0056146582,
   "open_positions": [
     {
@@ -32,7 +32,7 @@
       "rationale": "",
       "entry_cost": 127.2,
       "last_close": 32.04,
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "open_pnl": -0.0,
       "open_pnl_pct": -0.0,
       "to_stop_pct": -3.93,
@@ -70,14 +70,14 @@
       },
       "rationale": "",
       "entry_cost": 151.41,
-      "last_close": 53.48,
-      "as_of": "2026-12-23",
-      "open_pnl": 1486.68,
-      "open_pnl_pct": 0.98,
-      "to_stop_pct": -3.14,
-      "to_target_pct": 2.64,
-      "days_left": 4,
-      "progress": 0.544,
+      "last_close": 52.96,
+      "as_of": "2026-12-24",
+      "open_pnl": 0.0,
+      "open_pnl_pct": 0.0,
+      "to_stop_pct": -2.19,
+      "to_target_pct": 3.64,
+      "days_left": 3,
+      "progress": 0.375,
       "action": "Behall"
     }
   ],
@@ -1392,6 +1392,12 @@
     {
       "date": "2026-12-23",
       "equity": 1009958.52,
+      "cash": 984258.01,
+      "open_positions": 2
+    },
+    {
+      "date": "2026-12-24",
+      "equity": 1008471.85,
       "cash": 984258.01,
       "open_positions": 2
     }

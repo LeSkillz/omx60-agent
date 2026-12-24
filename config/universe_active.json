@@ -187,11 +187,6 @@
       "sector": "Dagligvaror"
     },
     {
-      "ticker": "BALD-B.ST",
-      "name": "Balder B",
-      "sector": "Fastighet"
-    },
-    {
       "ticker": "LATO-B.ST",
       "name": "Latour B",
       "sector": "Finans"
@@ -300,11 +295,16 @@
       "ticker": "ALLEI.ST",
       "name": "Alleima",
       "sector": "Material"
+    },
+    {
+      "ticker": "FABG.ST",
+      "name": "Fabege",
+      "sector": "Fastighet"
     }
   ],
   "excluded": [
+    "BALD-B.ST",
     "DOM.ST",
-    "FABG.ST",
     "HUSQ-B.ST",
     "INSTAL.ST",
     "JM.ST",
