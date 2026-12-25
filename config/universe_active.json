@@ -112,11 +112,6 @@
       "sector": "Industri"
     },
     {
-      "ticker": "ATCO-B.ST",
-      "name": "Atlas Copco B",
-      "sector": "Industri"
-    },
-    {
       "ticker": "SKA-B.ST",
       "name": "Skanska B",
       "sector": "Industri"
@@ -300,11 +295,16 @@
       "ticker": "ALLEI.ST",
       "name": "Alleima",
       "sector": "Material"
+    },
+    {
+      "ticker": "FABG.ST",
+      "name": "Fabege",
+      "sector": "Fastighet"
     }
   ],
   "excluded": [
+    "ATCO-B.ST",
     "DOM.ST",
-    "FABG.ST",
     "HUSQ-B.ST",
     "INSTAL.ST",
     "JM.ST",
