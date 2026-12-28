@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-28",
   "members": [
     {
       "ticker": "INVE-B.ST",
@@ -42,23 +42,23 @@
       "sector": "Halsovard"
     },
     {
-      "ticker": "SAND.ST",
-      "name": "Sandvik",
-      "sector": "Industri"
-    },
-    {
       "ticker": "ASSA-B.ST",
       "name": "Assa Abloy B",
       "sector": "Industri"
     },
     {
-      "ticker": "EQT.ST",
-      "name": "EQT",
-      "sector": "Finans"
+      "ticker": "SAND.ST",
+      "name": "Sandvik",
+      "sector": "Industri"
     },
     {
       "ticker": "SHB-A.ST",
       "name": "Handelsbanken A",
+      "sector": "Finans"
+    },
+    {
+      "ticker": "EQT.ST",
+      "name": "EQT",
       "sector": "Finans"
     },
     {
@@ -114,6 +114,11 @@
     {
       "ticker": "SKA-B.ST",
       "name": "Skanska B",
+      "sector": "Industri"
+    },
+    {
+      "ticker": "ATCO-B.ST",
+      "name": "Atlas Copco B",
       "sector": "Industri"
     },
     {
@@ -197,14 +202,14 @@
       "sector": "Industri"
     },
     {
-      "ticker": "GETI-B.ST",
-      "name": "Getinge B",
-      "sector": "Halsovard"
-    },
-    {
       "ticker": "SAVE.ST",
       "name": "Nordnet",
       "sector": "Finans"
+    },
+    {
+      "ticker": "GETI-B.ST",
+      "name": "Getinge B",
+      "sector": "Halsovard"
     },
     {
       "ticker": "EPI-B.ST",
@@ -295,16 +300,11 @@
       "ticker": "ALLEI.ST",
       "name": "Alleima",
       "sector": "Material"
-    },
-    {
-      "ticker": "FABG.ST",
-      "name": "Fabege",
-      "sector": "Fastighet"
     }
   ],
   "excluded": [
-    "ATCO-B.ST",
     "DOM.ST",
+    "FABG.ST",
     "HUSQ-B.ST",
     "INSTAL.ST",
     "JM.ST",
