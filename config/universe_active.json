@@ -47,14 +47,14 @@
       "sector": "Industri"
     },
     {
-      "ticker": "SAND.ST",
-      "name": "Sandvik",
-      "sector": "Industri"
-    },
-    {
       "ticker": "SHB-A.ST",
       "name": "Handelsbanken A",
       "sector": "Finans"
+    },
+    {
+      "ticker": "SAND.ST",
+      "name": "Sandvik",
+      "sector": "Industri"
     },
     {
       "ticker": "EQT.ST",
@@ -107,13 +107,13 @@
       "sector": "Fastighet"
     },
     {
-      "ticker": "EPI-A.ST",
-      "name": "Epiroc A",
+      "ticker": "SKA-B.ST",
+      "name": "Skanska B",
       "sector": "Industri"
     },
     {
-      "ticker": "SKA-B.ST",
-      "name": "Skanska B",
+      "ticker": "EPI-A.ST",
+      "name": "Epiroc A",
       "sector": "Industri"
     },
     {
@@ -187,6 +187,11 @@
       "sector": "Dagligvaror"
     },
     {
+      "ticker": "MTRS.ST",
+      "name": "Munters",
+      "sector": "Industri"
+    },
+    {
       "ticker": "BALD-B.ST",
       "name": "Balder B",
       "sector": "Fastighet"
@@ -195,11 +200,6 @@
       "ticker": "LATO-B.ST",
       "name": "Latour B",
       "sector": "Finans"
-    },
-    {
-      "ticker": "MTRS.ST",
-      "name": "Munters",
-      "sector": "Industri"
     },
     {
       "ticker": "SAVE.ST",
@@ -227,14 +227,14 @@
       "sector": "Sallankopsvaror"
     },
     {
-      "ticker": "AZA.ST",
-      "name": "Avanza Bank",
-      "sector": "Finans"
-    },
-    {
       "ticker": "ELUX-B.ST",
       "name": "Electrolux B",
       "sector": "Sallankopsvaror"
+    },
+    {
+      "ticker": "AZA.ST",
+      "name": "Avanza Bank",
+      "sector": "Finans"
     },
     {
       "ticker": "LUND-B.ST",
@@ -252,13 +252,13 @@
       "sector": "Sallankopsvaror"
     },
     {
-      "ticker": "BILL.ST",
-      "name": "Billerud",
+      "ticker": "HOLM-B.ST",
+      "name": "Holmen B",
       "sector": "Material"
     },
     {
-      "ticker": "HOLM-B.ST",
-      "name": "Holmen B",
+      "ticker": "BILL.ST",
+      "name": "Billerud",
       "sector": "Material"
     },
     {
@@ -292,14 +292,14 @@
       "sector": "Industri"
     },
     {
-      "ticker": "TRUE-B.ST",
-      "name": "Truecaller B",
-      "sector": "Teknik"
-    },
-    {
       "ticker": "ALLEI.ST",
       "name": "Alleima",
       "sector": "Material"
+    },
+    {
+      "ticker": "TRUE-B.ST",
+      "name": "Truecaller B",
+      "sector": "Teknik"
     }
   ],
   "excluded": [
