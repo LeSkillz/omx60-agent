@@ -1,14 +1,99 @@
 {
   "date": "2026-12-29",
-  "n_positions": 2,
-  "hit_rate": 0.0,
-  "avg_signed_return_pct": 0.0,
-  "benchmark_return_pct": null,
-  "equity": 1008471.85,
-  "filled": [],
-  "rejected": [],
-  "closed_trades": [],
+  "n_positions": 7,
+  "hit_rate": 0.571,
+  "avg_signed_return_pct": 0.141,
+  "benchmark_return_pct": 0.101,
+  "equity": 1009511.05,
+  "filled": [
+    "ESSITY-B.ST @ 293.00 (516 st, gap +0.1%)",
+    "TRUE-B.ST @ 31.50 (2975 st, gap +1.2%)",
+    "BOL.ST @ 453.00 (267 st, gap -0.3%)",
+    "EVO.ST @ 916.00 (165 st, gap -0.2%)",
+    "SAAB-B.ST @ 766.50 (183 st, gap +0.3%)"
+  ],
+  "rejected": [
+    "SKA-B.ST (bruttoexponeringstak)",
+    "CAST.ST (bruttoexponeringstak)",
+    "INVE-B.ST (bruttoexponeringstak)",
+    "BEIJ-B.ST (bruttoexponeringstak)",
+    "INDU-C.ST (bruttoexponeringstak)"
+  ],
+  "closed_trades": [
+    {
+      "signal_date": "2026-12-23",
+      "opened": "2026-12-23",
+      "ticker": "TELIA.ST",
+      "name": "Telia",
+      "direction": "long",
+      "horizon": "week",
+      "shares": 2859,
+      "entry": 52.96,
+      "score": 0.532,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.451,
+        "trend": 0.724,
+        "reversal": -0.171,
+        "volume": 0.09,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "closed": "2026-12-29",
+      "exit": 53.44,
+      "reason": "tid",
+      "pnl_sek": 1068.12,
+      "pnl_pct": 0.906,
+      "held_days": 5
+    },
+    {
+      "signal_date": "2026-12-29",
+      "opened": "2026-12-29",
+      "ticker": "ESSITY-B.ST",
+      "name": "Essity B",
+      "direction": "long",
+      "horizon": "day",
+      "shares": 516,
+      "entry": 293.0,
+      "score": 0.408,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.152,
+        "trend": 0.706,
+        "reversal": 0.353,
+        "volume": -0.002,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "closed": "2026-12-29",
+      "exit": 292.1,
+      "reason": "tid",
+      "pnl_sek": -766.31,
+      "pnl_pct": -0.307,
+      "held_days": 1
+    }
+  ],
   "detail": [
+    {
+      "ticker": "TELIA.ST",
+      "name": "Telia",
+      "direction": "long",
+      "horizon": "week",
+      "status": "stangd (tid)",
+      "signed_return_pct": 0.906,
+      "hit": true
+    },
+    {
+      "ticker": "ESSITY-B.ST",
+      "name": "Essity B",
+      "direction": "long",
+      "horizon": "day",
+      "status": "stangd (tid)",
+      "signed_return_pct": -0.307,
+      "hit": false
+    },
     {
       "ticker": "HUSQ-B.ST",
       "name": "Husqvarna B",
@@ -19,14 +104,50 @@
       "hit": false
     },
     {
-      "ticker": "TELIA.ST",
-      "name": "Telia",
+      "ticker": "TRUE-B.ST",
+      "name": "Truecaller B",
       "direction": "long",
       "horizon": "week",
       "status": "oppen",
-      "signed_return_pct": 0.0,
+      "signed_return_pct": -1.11,
       "hit": false
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden",
+      "direction": "short",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": 0.18,
+      "hit": true
+    },
+    {
+      "ticker": "EVO.ST",
+      "name": "Evolution",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": 0.68,
+      "hit": true
+    },
+    {
+      "ticker": "SAAB-B.ST",
+      "name": "Saab B",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": 0.64,
+      "hit": true
     }
   ],
-  "ic": {}
+  "ic": {
+    "momentum": -0.14920811336482356,
+    "trend": 0.029865281962055686,
+    "reversal": -0.4766323978883024,
+    "volume": 0.32342317310364,
+    "fundamental": NaN,
+    "sentiment": NaN,
+    "macro": NaN,
+    "score": -0.007335370936371194
+  }
 }
