@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-30",
+  "n_positions": 7,
+  "hit_rate": 0.429,
+  "avg_signed_return_pct": 0.007,
+  "benchmark_return_pct": 0.005,
+  "equity": 1008788.42,
+  "filled": [
+    "INVE-B.ST @ 426.90 (354 st, gap -0.0%)",
+    "TELIA.ST @ 53.44 (2833 st, gap -0.1%)"
+  ],
+  "rejected": [
+    "TRUE-B.ST (redan exponering mot bolaget)",
+    "BOL.ST (redan exponering mot bolaget)",
+    "EVO.ST (redan exponering mot bolaget)",
+    "GETI-B.ST (bruttoexponeringstak)",
+    "SAAB-B.ST (redan exponering mot bolaget)",
+    "SKA-B.ST (bruttoexponeringstak)",
+    "CAST.ST (bruttoexponeringstak)",
+    "SAVE.ST (bruttoexponeringstak)"
+  ],
+  "closed_trades": [
+    {
+      "signal_date": "2026-12-30",
+      "opened": "2026-12-30",
+      "ticker": "INVE-B.ST",
+      "name": "Investor B",
+      "direction": "long",
+      "horizon": "day",
+      "shares": 354,
+      "entry": 426.9,
+      "score": 0.431,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.232,
+        "trend": 0.695,
+        "reversal": -0.034,
+        "volume": 0.498,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "closed": "2026-12-30",
+      "exit": 426.25,
+      "reason": "tid",
+      "pnl_sek": -532.11,
+      "pnl_pct": -0.152,
+      "held_days": 1
+    }
+  ],
+  "detail": [
+    {
+      "ticker": "INVE-B.ST",
+      "name": "Investor B",
+      "direction": "long",
+      "horizon": "day",
+      "status": "stangd (tid)",
+      "signed_return_pct": -0.152,
+      "hit": false
+    },
+    {
+      "ticker": "HUSQ-B.ST",
+      "name": "Husqvarna B",
+      "direction": "short",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -0.0,
+      "hit": false
+    },
+    {
+      "ticker": "TRUE-B.ST",
+      "name": "Truecaller B",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -1.24,
+      "hit": false
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden",
+      "direction": "short",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": -0.31,
+      "hit": false
+    },
+    {
+      "ticker": "EVO.ST",
+      "name": "Evolution",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": 0.76,
+      "hit": true
+    },
+    {
+      "ticker": "SAAB-B.ST",
+      "name": "Saab B",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": 0.5,
+      "hit": true
+    },
+    {
+      "ticker": "TELIA.ST",
+      "name": "Telia",
+      "direction": "long",
+      "horizon": "week",
+      "status": "oppen",
+      "signed_return_pct": 0.49,
+      "hit": true
+    }
+  ],
+  "ic": {
+    "momentum": 0.2516882058476634,
+    "trend": 0.06872498930855409,
+    "reversal": -0.011949423486197985,
+    "volume": -0.009948589786183473,
+    "fundamental": NaN,
+    "sentiment": NaN,
+    "macro": NaN,
+    "score": 0.16365152304702327
+  }
+}

@@ -102,6 +102,11 @@
       "sector": "Fastighet"
     },
     {
+      "ticker": "SKA-B.ST",
+      "name": "Skanska B",
+      "sector": "Industri"
+    },
+    {
       "ticker": "EPI-A.ST",
       "name": "Epiroc A",
       "sector": "Industri"
@@ -112,8 +117,8 @@
       "sector": "Sallankopsvaror"
     },
     {
-      "ticker": "SKA-B.ST",
-      "name": "Skanska B",
+      "ticker": "SKF-B.ST",
+      "name": "SKF B",
       "sector": "Industri"
     },
     {
@@ -122,8 +127,8 @@
       "sector": "Industri"
     },
     {
-      "ticker": "SKF-B.ST",
-      "name": "SKF B",
+      "ticker": "ALFA.ST",
+      "name": "Alfa Laval",
       "sector": "Industri"
     },
     {
@@ -132,23 +137,18 @@
       "sector": "Telekom"
     },
     {
-      "ticker": "ALFA.ST",
-      "name": "Alfa Laval",
-      "sector": "Industri"
-    },
-    {
       "ticker": "SECU-B.ST",
       "name": "Securitas B",
       "sector": "Industri"
     },
     {
-      "ticker": "SSAB-B.ST",
-      "name": "SSAB B",
+      "ticker": "SCA-B.ST",
+      "name": "SCA B",
       "sector": "Material"
     },
     {
-      "ticker": "SCA-B.ST",
-      "name": "SCA B",
+      "ticker": "SSAB-B.ST",
+      "name": "SSAB B",
       "sector": "Material"
     },
     {
@@ -177,24 +177,19 @@
       "sector": "Industri"
     },
     {
-      "ticker": "BALD-B.ST",
-      "name": "Balder B",
-      "sector": "Fastighet"
-    },
-    {
       "ticker": "AAK.ST",
       "name": "AAK",
       "sector": "Dagligvaror"
     },
     {
+      "ticker": "BALD-B.ST",
+      "name": "Balder B",
+      "sector": "Fastighet"
+    },
+    {
       "ticker": "MTRS.ST",
       "name": "Munters",
       "sector": "Industri"
-    },
-    {
-      "ticker": "LATO-B.ST",
-      "name": "Latour B",
-      "sector": "Finans"
     },
     {
       "ticker": "LIFCO-B.ST",
@@ -207,14 +202,14 @@
       "sector": "Halsovard"
     },
     {
-      "ticker": "SAVE.ST",
-      "name": "Nordnet",
+      "ticker": "LATO-B.ST",
+      "name": "Latour B",
       "sector": "Finans"
     },
     {
-      "ticker": "EPI-B.ST",
-      "name": "Epiroc B",
-      "sector": "Industri"
+      "ticker": "SAVE.ST",
+      "name": "Nordnet",
+      "sector": "Finans"
     },
     {
       "ticker": "INDT.ST",
@@ -222,13 +217,18 @@
       "sector": "Industri"
     },
     {
-      "ticker": "VOLCAR-B.ST",
-      "name": "Volvo Car B",
-      "sector": "Sallankopsvaror"
+      "ticker": "EPI-B.ST",
+      "name": "Epiroc B",
+      "sector": "Industri"
     },
     {
       "ticker": "ELUX-B.ST",
       "name": "Electrolux B",
+      "sector": "Sallankopsvaror"
+    },
+    {
+      "ticker": "VOLCAR-B.ST",
+      "name": "Volvo Car B",
       "sector": "Sallankopsvaror"
     },
     {
