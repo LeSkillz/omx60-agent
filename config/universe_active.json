@@ -172,6 +172,11 @@
       "sector": "Industri"
     },
     {
+      "ticker": "BEIJ-B.ST",
+      "name": "Beijer Ref B",
+      "sector": "Industri"
+    },
+    {
       "ticker": "AAK.ST",
       "name": "AAK",
       "sector": "Dagligvaror"
@@ -295,18 +300,13 @@
       "ticker": "JM.ST",
       "name": "JM",
       "sector": "Sallankopsvaror"
-    },
-    {
-      "ticker": "HUSQ-B.ST",
-      "name": "Husqvarna B",
-      "sector": "Sallankopsvaror"
     }
   ],
   "excluded": [
     "ALLEI.ST",
-    "BEIJ-B.ST",
     "DOM.ST",
     "FABG.ST",
+    "HUSQ-B.ST",
     "INSTAL.ST",
     "NOLA-B.ST",
     "SBB-B.ST",
