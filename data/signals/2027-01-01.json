@@ -1,0 +1,699 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T13:51:43",
+  "weights_used": {
+    "momentum": 0.3651,
+    "trend": 0.4761,
+    "reversal": 0.0317,
+    "volume": 0.0317,
+    "fundamental": 0.0317,
+    "sentiment": 0.0317,
+    "macro": 0.0317
+  },
+  "coverage": {
+    "priced": 60,
+    "qualitative": 0,
+    "missing": [],
+    "deduped": [
+      "BOL.ST (day, samma bolag som redan vald order)",
+      "TRUE-B.ST (day, samma bolag som redan vald order)",
+      "EVO.ST (day, samma bolag som redan vald order)",
+      "GETI-B.ST (day, samma bolag som redan vald order)",
+      "TELIA.ST (day, samma bolag som redan vald order)",
+      "SKA-B.ST (day, samma bolag som redan vald order)",
+      "CAST.ST (day, samma bolag som redan vald order)",
+      "SAAB-B.ST (day, samma bolag som redan vald order)"
+    ]
+  },
+  "macro": {},
+  "day_trades": [
+    {
+      "ticker": "INVE-B.ST",
+      "name": "Investor B",
+      "sector": "Finans",
+      "direction": "long",
+      "horizon": "day",
+      "score": 0.428,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.232,
+        "trend": 0.694,
+        "reversal": -0.023,
+        "volume": 0.446,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "ref_price": 426.25,
+      "shares": 354,
+      "stop": 417.92,
+      "target": 440.13,
+      "max_hold_days": 1,
+      "rationale": ""
+    }
+  ],
+  "week_trades": [
+    {
+      "ticker": "TRUE-B.ST",
+      "name": "Truecaller B",
+      "sector": "Teknik",
+      "direction": "long",
+      "horizon": "week",
+      "score": 0.594,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.642,
+        "trend": 0.7,
+        "reversal": 0.277,
+        "volume": -0.265,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "ref_price": 31.11,
+      "shares": 3048,
+      "stop": 29.46,
+      "target": 33.86,
+      "max_hold_days": 5,
+      "rationale": ""
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden",
+      "sector": "Material",
+      "direction": "short",
+      "horizon": "week",
+      "score": -0.574,
+      "confidence": 0.471,
+      "components": {
+        "momentum": -0.345,
+        "trend": -0.895,
+        "reversal": 0.193,
+        "volume": -0.184,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "ref_price": 454.4,
+      "shares": 277,
+      "stop": 472.55,
+      "target": 424.15,
+      "max_hold_days": 5,
+      "rationale": ""
+    },
+    {
+      "ticker": "EVO.ST",
+      "name": "Evolution",
+      "sector": "Sallankopsvaror",
+      "direction": "long",
+      "horizon": "week",
+      "score": 0.563,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.529,
+        "trend": 0.721,
+        "reversal": -0.257,
+        "volume": 0.175,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "ref_price": 923.0,
+      "shares": 163,
+      "stop": 904.86,
+      "target": 953.23,
+      "max_hold_days": 5,
+      "rationale": ""
+    },
+    {
+      "ticker": "TELIA.ST",
+      "name": "Telia",
+      "sector": "Telekom",
+      "direction": "long",
+      "horizon": "week",
+      "score": 0.548,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.499,
+        "trend": 0.721,
+        "reversal": -0.506,
+        "volume": 0.136,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "ref_price": 53.7,
+      "shares": 2814,
+      "stop": 52.62,
+      "target": 55.5,
+      "max_hold_days": 5,
+      "rationale": ""
+    },
+    {
+      "ticker": "GETI-B.ST",
+      "name": "Getinge B",
+      "sector": "Halsovard",
+      "direction": "long",
+      "horizon": "week",
+      "score": 0.518,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.431,
+        "trend": 0.712,
+        "reversal": 0.038,
+        "volume": -0.035,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "ref_price": 296.1,
+      "shares": 510,
+      "stop": 290.48,
+      "target": 305.47,
+      "max_hold_days": 5,
+      "rationale": ""
+    },
+    {
+      "ticker": "SAAB-B.ST",
+      "name": "Saab B",
+      "sector": "Industri",
+      "direction": "long",
+      "horizon": "week",
+      "score": 0.512,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.406,
+        "trend": 0.719,
+        "reversal": -0.795,
+        "volume": 0.356,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "ref_price": 770.3,
+      "shares": 189,
+      "stop": 743.77,
+      "target": 814.51,
+      "max_hold_days": 5,
+      "rationale": ""
+    },
+    {
+      "ticker": "SKA-B.ST",
+      "name": "Skanska B",
+      "sector": "Industri",
+      "direction": "long",
+      "horizon": "week",
+      "score": 0.507,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.378,
+        "trend": 0.721,
+        "reversal": -0.515,
+        "volume": 0.538,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "ref_price": 332.6,
+      "shares": 454,
+      "stop": 325.93,
+      "target": 343.72,
+      "max_hold_days": 5,
+      "rationale": ""
+    },
+    {
+      "ticker": "CAST.ST",
+      "name": "Castellum",
+      "sector": "Fastighet",
+      "direction": "long",
+      "horizon": "week",
+      "score": 0.495,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.36,
+        "trend": 0.72,
+        "reversal": -0.212,
+        "volume": 0.164,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "ref_price": 142.65,
+      "shares": 1059,
+      "stop": 140.09,
+      "target": 146.91,
+      "max_hold_days": 5,
+      "rationale": ""
+    },
+    {
+      "ticker": "SWED-A.ST",
+      "name": "Swedbank A",
+      "sector": "Finans",
+      "direction": "long",
+      "horizon": "week",
+      "score": 0.441,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.288,
+        "trend": 0.669,
+        "reversal": -0.301,
+        "volume": 0.167,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "ref_price": 405.1,
+      "shares": 373,
+      "stop": 395.14,
+      "target": 421.7,
+      "max_hold_days": 5,
+      "rationale": ""
+    }
+  ],
+  "pending_orders": [
+    {
+      "ticker": "INVE-B.ST",
+      "name": "Investor B",
+      "sector": "Finans",
+      "direction": "long",
+      "horizon": "day",
+      "score": 0.428,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.232,
+        "trend": 0.694,
+        "reversal": -0.023,
+        "volume": 0.446,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "ref_price": 426.25,
+      "shares": 354,
+      "stop": 417.92,
+      "target": 440.13,
+      "max_hold_days": 1,
+      "rationale": "",
+      "signal_date": "2027-01-01",
+      "atr14": 5.5501,
+      "stop_dist": 8.3251,
+      "target_dist": 13.8752,
+      "order_type": "marknad vid oppning",
+      "indicative_shares": 354
+    },
+    {
+      "ticker": "TRUE-B.ST",
+      "name": "Truecaller B",
+      "sector": "Teknik",
+      "direction": "long",
+      "horizon": "week",
+      "score": 0.594,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.642,
+        "trend": 0.7,
+        "reversal": 0.277,
+        "volume": -0.265,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "ref_price": 31.11,
+      "shares": 3048,
+      "stop": 29.46,
+      "target": 33.86,
+      "max_hold_days": 5,
+      "rationale": "",
+      "signal_date": "2027-01-01",
+      "atr14": 1.1019,
+      "stop_dist": 1.6528,
+      "target_dist": 2.7547,
+      "order_type": "marknad vid oppning",
+      "indicative_shares": 3048
+    },
+    {
+      "ticker": "BOL.ST",
+      "name": "Boliden",
+      "sector": "Material",
+      "direction": "short",
+      "horizon": "week",
+      "score": -0.574,
+      "confidence": 0.471,
+      "components": {
+        "momentum": -0.345,
+        "trend": -0.895,
+        "reversal": 0.193,
+        "volume": -0.184,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "ref_price": 454.4,
+      "shares": 277,
+      "stop": 472.55,
+      "target": 424.15,
+      "max_hold_days": 5,
+      "rationale": "",
+      "signal_date": "2027-01-01",
+      "atr14": 12.098,
+      "stop_dist": 18.147,
+      "target_dist": 30.2451,
+      "order_type": "marknad vid oppning",
+      "indicative_shares": 277
+    },
+    {
+      "ticker": "EVO.ST",
+      "name": "Evolution",
+      "sector": "Sallankopsvaror",
+      "direction": "long",
+      "horizon": "week",
+      "score": 0.563,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.529,
+        "trend": 0.721,
+        "reversal": -0.257,
+        "volume": 0.175,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "ref_price": 923.0,
+      "shares": 163,
+      "stop": 904.86,
+      "target": 953.23,
+      "max_hold_days": 5,
+      "rationale": "",
+      "signal_date": "2027-01-01",
+      "atr14": 12.0923,
+      "stop_dist": 18.1385,
+      "target_dist": 30.2308,
+      "order_type": "marknad vid oppning",
+      "indicative_shares": 163
+    },
+    {
+      "ticker": "TELIA.ST",
+      "name": "Telia",
+      "sector": "Telekom",
+      "direction": "long",
+      "horizon": "week",
+      "score": 0.548,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.499,
+        "trend": 0.721,
+        "reversal": -0.506,
+        "volume": 0.136,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "ref_price": 53.7,
+      "shares": 2814,
+      "stop": 52.62,
+      "target": 55.5,
+      "max_hold_days": 5,
+      "rationale": "",
+      "signal_date": "2027-01-01",
+      "atr14": 0.7213,
+      "stop_dist": 1.0819,
+      "target_dist": 1.8032,
+      "order_type": "marknad vid oppning",
+      "indicative_shares": 2814
+    },
+    {
+      "ticker": "GETI-B.ST",
+      "name": "Getinge B",
+      "sector": "Halsovard",
+      "direction": "long",
+      "horizon": "week",
+      "score": 0.518,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.431,
+        "trend": 0.712,
+        "reversal": 0.038,
+        "volume": -0.035,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "ref_price": 296.1,
+      "shares": 510,
+      "stop": 290.48,
+      "target": 305.47,
+      "max_hold_days": 5,
+      "rationale": "",
+      "signal_date": "2027-01-01",
+      "atr14": 3.7471,
+      "stop_dist": 5.6206,
+      "target_dist": 9.3677,
+      "order_type": "marknad vid oppning",
+      "indicative_shares": 510
+    },
+    {
+      "ticker": "SAAB-B.ST",
+      "name": "Saab B",
+      "sector": "Industri",
+      "direction": "long",
+      "horizon": "week",
+      "score": 0.512,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.406,
+        "trend": 0.719,
+        "reversal": -0.795,
+        "volume": 0.356,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "ref_price": 770.3,
+      "shares": 189,
+      "stop": 743.77,
+      "target": 814.51,
+      "max_hold_days": 5,
+      "rationale": "",
+      "signal_date": "2027-01-01",
+      "atr14": 17.6837,
+      "stop_dist": 26.5256,
+      "target_dist": 44.2094,
+      "order_type": "marknad vid oppning",
+      "indicative_shares": 189
+    },
+    {
+      "ticker": "SKA-B.ST",
+      "name": "Skanska B",
+      "sector": "Industri",
+      "direction": "long",
+      "horizon": "week",
+      "score": 0.507,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.378,
+        "trend": 0.721,
+        "reversal": -0.515,
+        "volume": 0.538,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "ref_price": 332.6,
+      "shares": 454,
+      "stop": 325.93,
+      "target": 343.72,
+      "max_hold_days": 5,
+      "rationale": "",
+      "signal_date": "2027-01-01",
+      "atr14": 4.4477,
+      "stop_dist": 6.6716,
+      "target_dist": 11.1193,
+      "order_type": "marknad vid oppning",
+      "indicative_shares": 454
+    },
+    {
+      "ticker": "CAST.ST",
+      "name": "Castellum",
+      "sector": "Fastighet",
+      "direction": "long",
+      "horizon": "week",
+      "score": 0.495,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.36,
+        "trend": 0.72,
+        "reversal": -0.212,
+        "volume": 0.164,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "ref_price": 142.65,
+      "shares": 1059,
+      "stop": 140.09,
+      "target": 146.91,
+      "max_hold_days": 5,
+      "rationale": "",
+      "signal_date": "2027-01-01",
+      "atr14": 1.7042,
+      "stop_dist": 2.5564,
+      "target_dist": 4.2606,
+      "order_type": "marknad vid oppning",
+      "indicative_shares": 1059
+    },
+    {
+      "ticker": "SWED-A.ST",
+      "name": "Swedbank A",
+      "sector": "Finans",
+      "direction": "long",
+      "horizon": "week",
+      "score": 0.441,
+      "confidence": 0.471,
+      "components": {
+        "momentum": 0.288,
+        "trend": 0.669,
+        "reversal": -0.301,
+        "volume": 0.167,
+        "fundamental": 0.0,
+        "sentiment": 0.0,
+        "macro": 0.0
+      },
+      "ref_price": 405.1,
+      "shares": 373,
+      "stop": 395.14,
+      "target": 421.7,
+      "max_hold_days": 5,
+      "rationale": "",
+      "signal_date": "2027-01-01",
+      "atr14": 6.6411,
+      "stop_dist": 9.9616,
+      "target_dist": 16.6027,
+      "order_type": "marknad vid oppning",
+      "indicative_shares": 373
+    }
+  ],
+  "top10": [
+    {
+      "index": "TRUE-B.ST",
+      "name": "Truecaller B",
+      "score": 0.568,
+      "confidence": 0.471
+    },
+    {
+      "index": "EVO.ST",
+      "name": "Evolution",
+      "score": 0.534,
+      "confidence": 0.471
+    },
+    {
+      "index": "TELIA.ST",
+      "name": "Telia",
+      "score": 0.514,
+      "confidence": 0.471
+    },
+    {
+      "index": "GETI-B.ST",
+      "name": "Getinge B",
+      "score": 0.497,
+      "confidence": 0.471
+    },
+    {
+      "index": "SKA-B.ST",
+      "name": "Skanska B",
+      "score": 0.482,
+      "confidence": 0.471
+    },
+    {
+      "index": "SAAB-B.ST",
+      "name": "Saab B",
+      "score": 0.477,
+      "confidence": 0.471
+    },
+    {
+      "index": "CAST.ST",
+      "name": "Castellum",
+      "score": 0.473,
+      "confidence": 0.471
+    },
+    {
+      "index": "SHB-A.ST",
+      "name": "Handelsbanken A",
+      "score": 0.432,
+      "confidence": 0.378
+    },
+    {
+      "index": "INVE-B.ST",
+      "name": "Investor B",
+      "score": 0.429,
+      "confidence": 0.471
+    },
+    {
+      "index": "SAVE.ST",
+      "name": "Nordnet",
+      "score": 0.428,
+      "confidence": 0.378
+    }
+  ],
+  "bottom10": [
+    {
+      "index": "HM-B.ST",
+      "name": "H&M B",
+      "score": -0.11,
+      "confidence": 0.471
+    },
+    {
+      "index": "MTRS.ST",
+      "name": "Munters",
+      "score": -0.147,
+      "confidence": 0.471
+    },
+    {
+      "index": "BILL.ST",
+      "name": "Billerud",
+      "score": -0.16,
+      "confidence": 0.378
+    },
+    {
+      "index": "AAK.ST",
+      "name": "AAK",
+      "score": -0.194,
+      "confidence": 0.471
+    },
+    {
+      "index": "EQT.ST",
+      "name": "EQT",
+      "score": -0.235,
+      "confidence": 0.378
+    },
+    {
+      "index": "HOLM-B.ST",
+      "name": "Holmen B",
+      "score": -0.316,
+      "confidence": 0.378
+    },
+    {
+      "index": "SCA-B.ST",
+      "name": "SCA B",
+      "score": -0.43,
+      "confidence": 0.378
+    },
+    {
+      "index": "BOL.ST",
+      "name": "Boliden",
+      "score": -0.552,
+      "confidence": 0.471
+    },
+    {
+      "index": "ELUX-B.ST",
+      "name": "Electrolux B",
+      "score": -0.663,
+      "confidence": 0.378
+    },
+    {
+      "index": "VOLCAR-B.ST",
+      "name": "Volvo Car B",
+      "score": -0.821,
+      "confidence": 0.378
+    }
+  ]
+}
